@@ -1,0 +1,2216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f4fd">
+<meta name="description" content="اختبار الأنماط الستة عشر: 48 عبارة قصيرة، ونتيجة فيها شرح نوعك، وأمثلة بلهجتك من 18 بلد عربي.">
+<title>اختبار الأنماط الستة عشر</title>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f6f4fd;
+  --bg-soft:#efeafc;
+  --card:#ffffff;
+  --card-2:#fbf9ff;
+  --ink:#241c3a;
+  --ink-2:#3a3155;
+  --muted:#6b6480;
+  --line:#ece7f8;
+  --line-2:#e2daf5;
+  --p:#6a35c9;
+  --p-2:#8a5cf0;
+  --p-soft:#efe8fd;
+  --p-soft-2:#f5f0fe;
+  --p-ink:#4a2492;
+  --green:#1a8f5a;
+  --green-bg:#e9f8f0;
+  --red:#cf4040;
+  --red-bg:#fdeced;
+  --amber:#a8700d;
+  --radius:20px;
+  --radius-sm:14px;
+  --shadow:0 12px 32px rgba(74,36,146,.09), 0 2px 8px rgba(74,36,146,.05);
+  --shadow-sm:0 4px 14px rgba(74,36,146,.07);
+  --head:64px;
+}
+html[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#120f1e;
+  --bg-soft:#1a1530;
+  --card:#1c1730;
+  --card-2:#231c3b;
+  --ink:#f3eefc;
+  --ink-2:#ded5f3;
+  --muted:#a79dc2;
+  --line:#2c2444;
+  --line-2:#372d52;
+  --p:#a97cff;
+  --p-2:#c0a0ff;
+  --p-soft:#2a2148;
+  --p-soft-2:#241d3d;
+  --p-ink:#d8c4ff;
+  --green:#4bd396;
+  --green-bg:#15302a;
+  --red:#ff8484;
+  --red-bg:#331c24;
+  --amber:#e0b055;
+  --shadow:0 12px 32px rgba(0,0,0,.4), 0 2px 8px rgba(0,0,0,.3);
+  --shadow-sm:0 4px 14px rgba(0,0,0,.28);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Noto Sans Arabic","Noto Kufi Arabic","Noto Naskh Arabic","Segoe UI",Tahoma,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  font-size:16px;
+  line-height:1.8;
+  overflow-x:hidden;
+  transition:background .2s ease, color .2s ease;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:
+    radial-gradient(40% 32% at 85% 0%, rgba(138,92,240,.16), transparent 70%),
+    radial-gradient(36% 30% at 8% 6%, rgba(106,53,201,.12), transparent 72%);
+  pointer-events:none;
+  z-index:0;
+}
+html[data-theme="dark"] body::before{
+  background:
+    radial-gradient(40% 32% at 85% 0%, rgba(138,92,240,.22), transparent 70%),
+    radial-gradient(36% 30% at 8% 6%, rgba(106,53,201,.18), transparent 72%);
+}
+h1,h2,h3,p{margin:0}
+p{margin:0 0 12px}
+p:last-child{margin-bottom:0}
+a{color:var(--p);text-decoration:none}
+svg{display:block}
+
+/* ============ الشريط العلوي ============ */
+.site-head{
+  position:sticky;top:0;z-index:40;
+  background:var(--card);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 14px rgba(74,36,146,.05);
+}
+.site-head-in{
+  max-width:980px;margin:0 auto;
+  display:flex;align-items:center;gap:10px;
+  padding:10px 16px;min-height:var(--head);
+}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:16.5px;color:var(--ink);flex:0 0 auto}
+.logo{
+  width:36px;height:36px;border-radius:12px;flex:0 0 auto;
+  background:var(--p-soft);border:1px solid var(--line);
+  display:grid;place-items:center;color:#6042c6;
+}
+.logo svg{width:23px;height:23px;display:block}
+html[data-theme="dark"] .logo{background:rgba(169,124,255,.15);border-color:rgba(169,124,255,.26);color:#a97cff}
+.nav{display:flex;align-items:center;gap:2px;margin-inline-start:auto}
+.nav a{
+  font-size:14.5px;color:var(--muted);padding:7px 11px;border-radius:10px;
+  font-weight:600;white-space:nowrap;
+}
+.nav a:hover{background:var(--p-soft-2);color:var(--p)}
+.nav a.on{color:var(--p);background:var(--p-soft)}
+.head-actions{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+.icon-btn{
+  width:38px;height:38px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card-2);color:var(--ink);display:grid;place-items:center;
+  cursor:pointer;transition:background .15s ease, color .15s ease, border-color .15s ease;
+}
+.icon-btn:hover{color:var(--p);border-color:var(--line-2)}
+.icon-btn svg{width:19px;height:19px}
+.menu-btn{display:none}
+@media (max-width:660px){
+  .nav{
+    display:none;position:absolute;top:100%;inset-inline:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:8px 12px 14px;flex-direction:column;align-items:stretch;gap:2px;
+    border-radius:0 0 18px 18px;box-shadow:0 14px 24px rgba(74,36,146,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:12px 4px;border-radius:0;font-size:15px;border-bottom:1px solid var(--line)}
+  .nav a:last-child{border-bottom:0}
+  .nav a.on{background:transparent;color:var(--p);font-weight:800}
+  .menu-btn{display:grid}
+}
+
+/* ============ الحاوية ============ */
+.app{
+  position:relative;z-index:1;
+  max-width:820px;margin:0 auto;
+  padding:18px 16px calc(28px + env(safe-area-inset-bottom));
+}
+.screen{display:none}
+.screen.on{display:block;animation:fade .28s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .screen.on{animation:none}
+  *{transition:none !important;scroll-behavior:auto !important}
+}
+
+/* ============ عناصر عامة ============ */
+.card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:22px 18px;margin-bottom:14px;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  border:0;border-radius:14px;padding:14px 20px;
+  font:inherit;font-size:16.5px;font-weight:700;cursor:pointer;
+  transition:transform .12s ease, box-shadow .15s ease, background .15s ease, opacity .15s ease;
+}
+.btn:active{transform:scale(.985)}
+.btn svg{width:19px;height:19px}
+.btn-primary{background:var(--p);color:#fff;box-shadow:0 10px 22px rgba(106,53,201,.28)}
+html[data-theme="dark"] .btn-primary{color:#150f24}
+.btn-primary:hover{background:var(--p-2)}
+.btn[disabled]{opacity:.45;box-shadow:none;cursor:default}
+.btn-soft{background:var(--p-soft);color:var(--p-ink)}
+.btn-outline{background:transparent;color:var(--p);border:1.5px solid var(--line-2)}
+.btn-block{width:100%}
+.btn-sm{font-size:15px;padding:11px 16px;border-radius:12px}
+.pill{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--p-soft);color:var(--p-ink);
+  font-size:13px;font-weight:700;border-radius:999px;padding:5px 14px;
+}
+.pill svg{width:15px;height:15px}
+.i{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;line-height:0;font-size:18px}
+.i svg{width:1em;height:1em}
+.muted{color:var(--muted)}
+.small{font-size:13.5px;line-height:1.75}
+.note-line{
+  display:flex;gap:10px;align-items:flex-start;
+  background:var(--p-soft-2);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:12px 14px;
+  font-size:13.5px;color:var(--muted);line-height:1.7;
+}
+.note-line svg{width:18px;height:18px;flex:0 0 auto;color:var(--p);margin-top:3px}
+
+/* ============ الهيرو ============ */
+.hero{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:26px;box-shadow:var(--shadow);
+  padding:26px 18px 24px;margin-bottom:18px;
+  display:grid;gap:18px;text-align:center;
+}
+.hero-art{
+  position:relative;width:272px;height:258px;margin:0 auto;flex:0 0 auto;
+  display:grid;place-items:center;
+}
+.hero-art .ring{
+  position:absolute;left:50%;top:50%;width:252px;height:262px;margin:-131px 0 0 -126px;
+  border:1.5px solid var(--line-2);border-radius:50%;
+}
+.hero-art .ring.r1{transform:rotate(-24deg) scaleX(.84)}
+.hero-art .ring.r2{transform:rotate(28deg) scaleX(.6)}
+.art-card{
+  position:relative;z-index:2;width:186px;height:198px;border-radius:26px;
+  background:linear-gradient(160deg,#ffffff 8%,#efe9fc 100%);
+  border:1px solid rgba(255,255,255,.9);
+  box-shadow:0 24px 44px rgba(74,36,146,.20);
+  transform:rotate(-4deg);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+}
+.art-card .star{display:block;width:66px;height:66px;color:#6042c6}
+.art-card .star svg{display:block;width:100%;height:100%}
+.art-card .num{
+  font-size:37px;font-weight:800;line-height:1.15;color:#6042c6;letter-spacing:-.5px;
+  font-family:"Segoe UI",Tahoma,sans-serif;
+}
+.art-card .cap{font-size:12.5px;font-weight:600;color:#8b83a3}
+.art-card .dot{position:absolute;width:11px;height:11px;border-radius:50%;background:#bda6f2}
+.art-card .dot.d1{top:25px;left:20px}
+.art-card .dot.d2{bottom:31px;right:20px}
+.art-chip{
+  position:absolute;z-index:3;background:#fff;border:1px solid var(--line);
+  border-radius:15px;padding:9px 15px;font-weight:800;font-size:15px;letter-spacing:.6px;
+  color:#3b2a63;box-shadow:0 12px 24px rgba(74,36,146,.14);
+  font-family:"Segoe UI",Tahoma,sans-serif;
+}
+.art-chip.c1{top:36px;right:0}
+.art-chip.c2{bottom:44px;left:0}
+html[data-theme="dark"] .art-card{
+  background:linear-gradient(160deg,#f8f4ff 8%,#ded3f7 100%);
+  box-shadow:0 26px 48px rgba(0,0,0,.5);
+}
+html[data-theme="dark"] .art-chip{background:#1c1730;color:#ece7fa;border-color:rgba(169,124,255,.3)}
+html[data-theme="dark"] .hero-art .ring{border-color:rgba(169,124,255,.22)}
+@media (max-width:379px){
+  .hero-art{transform:scale(.9);transform-origin:top center;margin-bottom:-22px}
+}
+.hero h1{font-size:clamp(26px,7.4vw,38px);line-height:1.35;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+.hero .sub{color:var(--muted);font-size:15.5px;margin:10px auto 0;max-width:38ch}
+.hero .cta{margin-top:20px}
+.hero .cta .btn{width:100%;max-width:340px}
+.facts{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:10px;
+  margin:18px 0 0;padding:0;list-style:none;
+}
+.facts li{
+  display:flex;align-items:center;gap:7px;
+  font-size:13px;font-weight:600;color:var(--ink-2);
+  background:var(--card-2);border:1px solid var(--line);
+  border-radius:12px;padding:8px 12px;
+}
+.facts .i{font-size:16px;color:var(--p)}
+@media (min-width:720px){
+  .hero{
+    grid-template-columns:1fr 300px;align-items:center;
+    text-align:start;padding:34px 30px;gap:24px;
+  }
+  .hero-art{order:2;transform:scale(1.06)}
+  .hero .sub{margin-inline:0}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:340px}
+  .facts li{padding:8px 11px;justify-content:flex-start}
+  .hero .cta .btn{width:auto;min-width:260px}
+  .facts{justify-content:flex-start}
+}
+
+/* ============ الأقسام ============ */
+.sec{margin:26px 0}
+.sec-head{text-align:center;margin-bottom:14px}
+.sec-head h2{font-size:clamp(19px,4.6vw,23px);font-weight:800;text-wrap:balance}
+.sec-head p{color:var(--muted);font-size:14px;margin-top:6px}
+.sec-head::after{
+  content:"";display:block;width:52px;height:3px;border-radius:3px;
+  background:var(--p-soft);margin:12px auto 0;
+}
+.dims{display:grid;gap:10px}
+@media (min-width:720px){ .dims{grid-template-columns:1fr 1fr} }
+.dim{
+  display:flex;gap:12px;align-items:flex-start;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:14px;box-shadow:var(--shadow-sm);
+}
+.dim .pair{
+  flex:0 0 auto;direction:ltr;font-weight:800;font-size:13.5px;color:var(--p);
+  background:var(--p-soft);border-radius:9px;padding:5px 9px;letter-spacing:.02em;
+}
+.dim b{display:block;font-size:14.5px;margin-bottom:2px;color:var(--ink)}
+.dim span{font-size:13.5px;color:var(--muted);line-height:1.7}
+.benefits{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.benefits li{position:relative;padding-inline-start:30px;font-size:15px;color:var(--ink-2)}
+.benefits li svg{
+  position:absolute;inset-inline-start:0;top:4px;width:19px;height:19px;color:var(--p);
+}
+.tiles{display:grid;gap:10px}
+@media (min-width:480px){ .tiles{grid-template-columns:repeat(2,1fr)} }
+@media (min-width:860px){ .tiles{grid-template-columns:repeat(4,1fr)} }
+.tile{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:18px 14px;text-align:center;box-shadow:var(--shadow-sm);
+}
+.tile .ic{
+  width:46px;height:46px;border-radius:14px;margin:0 auto 10px;
+  background:var(--p-soft);color:var(--p);display:grid;place-items:center;
+}
+.tile .ic svg{width:23px;height:23px}
+.tile b{display:block;font-size:15px;margin-bottom:3px}
+.tile span{font-size:13px;color:var(--muted);line-height:1.7}
+.fam{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 14px 10px;margin-bottom:10px;box-shadow:var(--shadow-sm);
+}
+.fam-head{display:flex;align-items:center;gap:9px;margin-bottom:10px}
+.fam-head .dot{width:10px;height:10px;border-radius:4px;flex:0 0 auto}
+.fam-head b{font-size:15px}
+.fam-head span{font-size:12.5px;color:var(--muted)}
+.types{display:grid;gap:6px}
+@media (min-width:620px){ .types{grid-template-columns:1fr 1fr} }
+.trow{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:11px;background:var(--card-2);border:1px solid var(--line)}
+.trow .code{
+  direction:ltr;font-weight:800;font-size:12.5px;flex:0 0 auto;
+  border-radius:7px;padding:3px 8px;
+}
+.trow b{font-size:14px;flex:0 0 auto}
+.trow span{font-size:12.5px;color:var(--muted);line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media (min-width:640px){ .stats{grid-template-columns:repeat(3,1fr)} }
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px;box-shadow:var(--shadow-sm);
+}
+.stat b{display:block;font-size:20px;line-height:1.4;color:var(--p-ink)}
+.stat span{font-size:12.5px;color:var(--muted)}
+.tips{margin:0;padding-inline-start:22px;list-style-type:arabic-indic}
+.tips li{font-size:15px;color:var(--ink-2);margin-bottom:9px}
+.faq{display:grid;gap:8px}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:0 14px;box-shadow:var(--shadow-sm);
+}
+summary{
+  cursor:pointer;font-weight:700;font-size:15px;padding:14px 0;
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"";width:9px;height:9px;flex:0 0 auto;
+  border-right:2px solid var(--p);border-bottom:2px solid var(--p);
+  transform:rotate(45deg);transition:transform .2s ease;margin-inline-start:6px;
+}
+details[open] summary::after{transform:rotate(-135deg)}
+details p{font-size:14.5px;color:var(--muted);padding-bottom:14px;margin:0}
+.footer-note{
+  display:flex;gap:10px;align-items:flex-start;
+  background:var(--p-soft);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:13px 15px;
+  font-size:13px;color:var(--p-ink);line-height:1.75;margin-top:16px;
+}
+.footer-note svg{width:18px;height:18px;flex:0 0 auto;margin-top:3px}
+.site-foot{
+  background:#241a3f;color:#e9e2ff;margin-top:22px;
+  border-radius:22px;padding:22px 18px;
+  display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;
+}
+html[data-theme="dark"] .site-foot{background:#191231;border:1px solid var(--line)}
+.site-foot .brand{color:#fff;font-size:15px}
+.site-foot p{font-size:12.5px;color:#b9aede;margin:0}
+.site-foot .logo{background:rgba(255,255,255,.14);border-color:transparent;color:#fff}
+.site-foot .foot-lines{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.site-foot .wa-link{color:#c9b6ff;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(201,182,255,.55);padding-bottom:1px}
+.site-foot .wa-link:hover{color:#fff;border-bottom-color:#fff}
+
+/* ============ اختيار البلد ============ */
+.cgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+@media (min-width:600px){ .cgrid{grid-template-columns:repeat(3,1fr)} }
+.cbtn{
+  display:flex;align-items:center;gap:10px;
+  background:var(--card-2);border:1.5px solid var(--line);border-radius:var(--radius-sm);
+  padding:12px 13px;font:inherit;text-align:start;cursor:pointer;
+  transition:border-color .15s ease, background .15s ease, transform .12s ease;
+}
+.cbtn:active{transform:scale(.985)}
+.cbtn:hover{border-color:var(--line-2);background:var(--card)}
+.cbtn .radio{
+  width:18px;height:18px;border-radius:50%;border:2px solid var(--line-2);
+  flex:0 0 auto;display:grid;place-items:center;
+}
+.cbtn>span:last-child{flex:1 1 auto;min-width:0}
+.cbtn b{font-size:15px;display:block;line-height:1.5;text-align:start}
+.cbtn span{font-size:11.5px;color:var(--muted)}
+.cbtn.sel{border-color:var(--p);background:var(--p-soft)}
+.cbtn.sel .radio{border-color:var(--p)}
+.cbtn.sel .radio::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--p)}
+
+/* ============ شاشة الأسئلة ============ */
+.prog-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);
+  box-shadow:var(--shadow-sm);padding:12px 14px;margin-bottom:14px;
+  display:flex;align-items:center;gap:12px;
+}
+.prog-card .lab{font-size:13px;font-weight:700;color:var(--ink);white-space:nowrap}
+.prog-card .pct{font-size:12.5px;font-weight:700;color:var(--p);white-space:nowrap}
+.track{flex:1 1 auto;height:9px;background:var(--bg-soft);border-radius:999px;overflow:hidden}
+.track span{
+  display:block;height:100%;width:0;border-radius:999px;
+  background:linear-gradient(90deg,var(--p-2),var(--p));
+  transition:width .3s ease;
+}
+.qcard{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:24px 18px 20px;margin-bottom:14px;text-align:center;
+}
+.qcard .pill{margin-bottom:14px}
+.qtext{
+  font-size:clamp(19px,5.2vw,23px);line-height:1.6;font-weight:700;color:var(--ink);
+  max-width:34ch;margin:0 auto;
+}
+.qex{
+  margin:16px auto 0;padding-top:14px;border-top:1px dashed var(--line-2);
+  font-size:13.5px;line-height:1.8;color:var(--muted);max-width:36ch;
+}
+.qex b{color:var(--p);font-weight:700}
+.opts{display:grid;gap:9px}
+.opt{
+  display:flex;align-items:center;gap:12px;width:100%;text-align:start;
+  background:var(--card-2);border:1.5px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 15px;font:inherit;font-size:15.5px;color:var(--ink-2);cursor:pointer;
+  transition:border-color .15s ease, background .15s ease, transform .12s ease;
+}
+.opt:active{transform:scale(.99)}
+.opt:hover{border-color:var(--line-2);background:var(--card)}
+.opt .radio{
+  width:20px;height:20px;border-radius:50%;border:2px solid var(--line-2);
+  flex:0 0 auto;display:grid;place-items:center;transition:border-color .15s ease;
+}
+.opt .radio::after{
+  content:"";width:10px;height:10px;border-radius:50%;background:var(--p);
+  transform:scale(0);transition:transform .15s ease;
+}
+.opt.sel{border-color:var(--p);background:var(--p-soft);color:var(--ink)}
+.opt.sel .radio{border-color:var(--p)}
+.opt.sel .radio::after{transform:scale(1)}
+.qfoot{
+  display:none;
+  position:fixed;inset-inline:0;bottom:0;z-index:30;
+  background:var(--card);border-top:1px solid var(--line);
+  box-shadow:0 -8px 24px rgba(74,36,146,.08);
+  padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+}
+body.on-quiz .qfoot{display:block}
+body.on-quiz .app{padding-bottom:118px}
+.qfoot-in{max-width:820px;margin:0 auto;display:flex;gap:10px}
+.qfoot .btn{flex:1 1 0;padding:13px 16px;font-size:15.5px}
+.hint{text-align:center;color:var(--muted);font-size:12.5px;margin:14px 0 0}
+
+/* ============ النتيجة ============ */
+.done{
+  display:flex;align-items:center;justify-content:center;gap:9px;
+  background:var(--green-bg);color:var(--green);
+  border-radius:var(--radius-sm);padding:11px 14px;font-weight:700;font-size:14px;
+  margin-bottom:14px;
+}
+.done svg{width:19px;height:19px}
+.rhead{text-align:center;padding:8px 0 4px}
+.code4{
+  display:flex;justify-content:center;gap:8px;direction:ltr;margin:12px 0 6px;
+}
+.code4 b{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:clamp(44px,12vw,54px);height:clamp(50px,13.5vw,60px);
+  border-radius:15px;background:var(--p-soft);color:var(--p-ink);
+  font-size:clamp(21px,6vw,26px);font-weight:800;
+}
+.rname{font-size:clamp(22px,6vw,28px);font-weight:800;margin:0 0 4px}
+.rtag{color:var(--tone);font-size:14px;font-weight:700;margin:0 0 14px}
+.rdesc{color:var(--ink-2);font-size:15.5px;text-align:start;margin:0}
+.quick{display:grid;gap:10px;margin-top:16px}
+@media (min-width:620px){ .quick{grid-template-columns:1fr 1fr} }
+.qbox{border-radius:var(--radius-sm);border:1px solid var(--line);overflow:hidden}
+.qbox .qb-head{
+  display:flex;align-items:center;gap:8px;padding:10px 14px;font-weight:800;font-size:14px;
+}
+.qbox.good .qb-head{background:var(--green-bg);color:var(--green)}
+.qbox.warn .qb-head{background:var(--red-bg);color:var(--red)}
+.qbox ul{list-style:none;margin:0;padding:10px 14px 12px}
+.qbox li{position:relative;padding-inline-start:16px;font-size:14px;color:var(--ink-2);margin-bottom:6px;line-height:1.75}
+.qbox li:last-child{margin-bottom:0}
+.qbox li::before{content:"";position:absolute;inset-inline-start:0;top:11px;width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.55}
+.qbox.good li::before{background:var(--green)}
+.qbox.warn li::before{background:var(--red)}
+.sect{margin-top:18px}
+.sect h3{font-size:15px;margin:0 0 8px;color:var(--p-ink);display:flex;align-items:center;gap:8px}
+.sect h3 svg{width:17px;height:17px;color:var(--p)}
+.sect p{margin:0;font-size:15px;color:var(--ink-2)}
+.axes{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.ax{margin-bottom:14px}
+.ax:last-child{margin-bottom:0}
+.ax-top{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--muted);margin-bottom:7px}
+.ax-top b{font-size:14px;color:var(--ink);font-weight:800}
+.ax-top em{font-style:normal;color:var(--p);font-weight:700}
+.ax-track{position:relative;margin-inline:9px;height:10px;border-radius:999px;background:var(--bg-soft)}
+.ax-track .fill{position:absolute;inset-inline-start:0;top:0;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--p-2),var(--p))}
+.ax-track .knob{
+  position:absolute;top:50%;width:16px;height:16px;border-radius:50%;
+  background:var(--card);border:3px solid var(--p);transform:translateY(-50%);
+  box-shadow:0 2px 6px rgba(20,25,38,.18);
+}
+.tnote{
+  margin:14px 0 0;padding:12px 14px;border-radius:var(--radius-sm);white-space:pre-line;
+  background:var(--p-soft-2);border:1px solid var(--line);
+  color:var(--muted);font-size:13.5px;line-height:1.75;
+}
+.r-actions{display:grid;gap:9px;margin-top:16px}
+@media (min-width:560px){ .r-actions{grid-template-columns:1fr 1fr} }
+.toast{
+  position:fixed;inset-inline:0;bottom:96px;margin:0 auto;width:max-content;max-width:88vw;
+  background:var(--ink);color:var(--bg);font-size:14px;padding:10px 18px;border-radius:999px;
+  box-shadow:0 10px 26px rgba(20,25,38,.3);opacity:0;transform:translateY(12px);
+  transition:opacity .22s ease, transform .22s ease;pointer-events:none;z-index:60;
+}
+html[data-theme="dark"] .toast{background:#f3eefc;color:#1a1530}
+.toast.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="site-head-in">
+    <a class="brand" href="#" id="brand-link">
+      <span class="logo" aria-hidden="true"></span>
+      <span>اختبار الأنماط</span>
+    </a>
+    <nav class="nav" id="site-nav">
+      <a href="#" data-go="landing" class="on">الرئيسية</a>
+      <a href="#sec-types" data-scroll="sec-types">الأنماط</a>
+      <a href="#sec-about" data-scroll="sec-about">عن الاختبار</a>
+      <a href="#sec-faq" data-scroll="sec-faq">الأسئلة الشائعة</a>
+    </nav>
+    <div class="head-actions">
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="القائمة" aria-expanded="false"></button>
+      <button class="icon-btn" id="theme-btn" type="button" aria-label="الوضع الليلي"></button>
+    </div>
+  </div>
+</header>
+
+<div class="app">
+
+<!-- ================= الصفحة التعريفية ================= -->
+<section class="screen on" id="scr-landing">
+
+  <div class="hero">
+    <div class="hero-art" aria-hidden="true">
+      <span class="ring r1"></span><span class="ring r2"></span>
+      <div class="art-card">
+        <span class="star"><svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true" focusable="false"><polygon points="49.83,38.50 48.15,5.04 51.85,5.04 50.17,38.50"/><polygon points="52.81,38.85 59.85,6.09 63.42,7.05 53.14,38.94"/><polygon points="55.60,39.96 70.88,10.14 74.08,11.98 55.90,40.13"/><polygon points="58.01,41.75 80.49,16.90 83.10,19.51 58.25,41.99"/><polygon points="59.87,44.10 88.02,25.92 89.86,29.12 60.04,44.40"/><polygon points="61.06,46.86 92.95,36.58 93.91,40.15 61.15,47.19"/><polygon points="61.50,49.83 94.96,48.15 94.96,51.85 61.50,50.17"/><polygon points="61.15,52.81 93.91,59.85 92.95,63.42 61.06,53.14"/><polygon points="60.04,55.60 89.86,70.88 88.02,74.08 59.87,55.90"/><polygon points="58.25,58.01 83.10,80.49 80.49,83.10 58.01,58.25"/><polygon points="55.90,59.87 74.08,88.02 70.88,89.86 55.60,60.04"/><polygon points="53.14,61.06 63.42,92.95 59.85,93.91 52.81,61.15"/><polygon points="50.17,61.50 51.85,94.96 48.15,94.96 49.83,61.50"/><polygon points="47.19,61.15 40.15,93.91 36.58,92.95 46.86,61.06"/><polygon points="44.40,60.04 29.12,89.86 25.92,88.02 44.10,59.87"/><polygon points="41.99,58.25 19.51,83.10 16.90,80.49 41.75,58.01"/><polygon points="40.13,55.90 11.98,74.08 10.14,70.88 39.96,55.60"/><polygon points="38.94,53.14 7.05,63.42 6.09,59.85 38.85,52.81"/><polygon points="38.50,50.17 5.04,51.85 5.04,48.15 38.50,49.83"/><polygon points="38.85,47.19 6.09,40.15 7.05,36.58 38.94,46.86"/><polygon points="39.96,44.40 10.14,29.12 11.98,25.92 40.13,44.10"/><polygon points="41.75,41.99 16.90,19.51 19.51,16.90 41.99,41.75"/><polygon points="44.10,40.13 25.92,11.98 29.12,10.14 44.40,39.96"/><polygon points="46.86,38.94 36.58,7.05 40.15,6.09 47.19,38.85"/></svg></span>
+        <span class="num">16</span>
+        <span class="cap">نمطًا مختلفًا</span>
+        <span class="dot d1"></span><span class="dot d2"></span>
+      </div>
+      <span class="art-chip c1">E / I</span>
+      <span class="art-chip c2">T / F</span>
+    </div>
+    <div>
+      <h1>اختبار الأنماط الستة عشر</h1>
+      <p class="sub">48 عبارة قصيرة، ونتيجة مفصّلة من 16 نمط، وأمثلة بلهجتك انت.</p>
+      <div class="cta">
+        <button class="btn btn-primary" id="cta-top" type="button">ابدأ الاختبار</button>
+      </div>
+      <ul class="facts">
+        <li><span class="i" data-ic="list"></span>48 عبارة</li>
+        <li><span class="i" data-ic="clock"></span>حوالي 6 دقايق</li>
+        <li><span class="i" data-ic="globe"></span>18 بلد ولهجة</li>
+        <li><span class="i" data-ic="lock"></span>بدون تسجيل</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec" id="sec-about">
+    <div class="sec-head">
+      <h2>إيه هو MBTI؟</h2>
+      <p>أربع محاور، وكل محور في اتجاهين</p>
+    </div>
+    <div class="card">
+      <p>MBTI طريقة لوصف تفضيلاتك في أربع حاجات: منين بتاخد طاقتك، إزاي بتاخد معلوماتك، إزاي بتاخد قرارك، وإزاي بترتب يومك. كل محور فيه اتجاهين، والنتيجة أربع حروف بتوصف المزيج اللي عندك.</p>
+      <p>مفيش اتجاه أحسن من اتجاه. كل واحد فيهم له قوته وله تمنه، والاختبار مش بيقيس ذكاء ولا نجاح ولا «شخصية أحسن».</p>
+      <p class="small muted">الاختبار هنا مبني على نفس الأفكار، لكنه أداة للتعرف على النفس والتسلية. مش تشخيص نفسي، ومش مقياس علمي معتمد، ومش بديل عن رأي مختص.</p>
+    </div>
+    <div class="dims">
+      <div class="dim">
+        <span class="pair">E / I</span>
+        <div><b>منين بتاخد طاقتك</b><span>انبساط (E) يعني إن الناس والحركة بيشدّوك، وانطواء (I) يعني إن الهدوء والتركيز جوّاك بيرجّعوك.</span></div>
+      </div>
+      <div class="dim">
+        <span class="pair">S / N</span>
+        <div><b>إزاي بتاخد معلوماتك</b><span>واقع (S) يعني تفاصيل ومحسوس وواضح، وحدس (N) يعني أنماط واحتمالات و«لو حصل كذا».</span></div>
+      </div>
+      <div class="dim">
+        <span class="pair">T / F</span>
+        <div><b>إزاي بتاخد قرارك</b><span>تفكير (T) يعني منطق واتساق، وإحساس (F) يعني مشاعر الناس والتناغم بينكم.</span></div>
+      </div>
+      <div class="dim">
+        <span class="pair">J / P</span>
+        <div><b>إزاي بترتب يومك</b><span>حسم (J) يعني خطة وقرار مقفول، ومرونة (P) يعني خيارات مفتوحة وتعديل في الطريق.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head">
+      <h2>هتستفيد إيه؟</h2>
+      <p>النتيجة بداية كلام عن نفسك، مش حكم عليها</p>
+    </div>
+    <div class="card">
+      <ul class="benefits">
+        <li><span class="i" data-ic="spark"></span>تعرف ليه مواقف معينة بتتعبك، وليه مواقف تانية بترجّعلك طاقتك.</li>
+        <li><span class="i" data-ic="users"></span>تفهم إن طريقة الناس مش زي طريقتك، من غير ما تحكم عليهم.</li>
+        <li><span class="i" data-ic="star"></span>تشوف نقاط قوتك اللي تستحق تدعّمها، وحاجات بتاخد منك أكتر من اللازم.</li>
+        <li><span class="i" data-ic="book"></span>تختار طريقة مذاكرة وشغل ماشية مع طبيعتك، مش ضدها.</li>
+        <li><span class="i" data-ic="heart"></span>تلاقي كلام تقدر تشاركه مع صاحبك أو شريكك عشان تفهموا بعض.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec" id="sec-types">
+    <div class="sec-head">
+      <h2>الستة عشر نمطاً</h2>
+      <p>الأنماط بتتجمع في أربع عائلات، وكل عائلة فيها أربعة أنماط</p>
+    </div>
+    <div id="types-grid"></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head">
+      <h2>النتيجة بتقدملك إيه؟</h2>
+    </div>
+    <div class="tiles">
+      <div class="tile">
+        <div class="ic"><span class="i" data-ic="id"></span></div>
+        <b>الكود واسم النمط</b>
+        <span>أربع حروف، واسم النمط بالعربي، وسطر بيوصف طريقتك.</span>
+      </div>
+      <div class="tile">
+        <div class="ic"><span class="i" data-ic="chart"></span></div>
+        <b>محاورك بالأرقام</b>
+        <span>مؤشر لكل محور يوضح انت ميّال ناحية إيه، وبنسبة قد إيه.</span>
+      </div>
+      <div class="tile">
+        <div class="ic"><span class="i" data-ic="copy"></span></div>
+        <b>نص جاهز للمشاركة</b>
+        <span>زر ينسخ النتيجة كنص تبعته لأي حد، وزر تبدأ من الأول.</span>
+      </div>
+      <div class="tile">
+        <div class="ic"><span class="i" data-ic="globe"></span></div>
+        <b>بلهجتك انت</b>
+        <span>مثال تحت كل عبارة من بلدك، من 18 بلد ولهجة عربية.</span>
+      </div>
+    </div>
+    <div class="card" style="margin-top:10px">
+      <ul class="benefits">
+        <li><span class="i" data-ic="check"></span>نقاط قوتك، وحاجات تحتاج انتباهك من غير مبالغة ولا تخويف.</li>
+        <li><span class="i" data-ic="check"></span>سطرين عن طريقة تعاملك مع الناس، وسطرين عن مذاكرتك وشغلك.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head">
+      <h2>الاختبار في أرقام</h2>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>48</b><span>عبارة قصيرة</span></div>
+      <div class="stat"><b>4</b><span>محاور، 12 عبارة لكل محور</span></div>
+      <div class="stat"><b>16</b><span>نمط ونتيجة مفصّلة</span></div>
+      <div class="stat"><b>18</b><span>بلد ولهجة للأمثلة</span></div>
+      <div class="stat"><b>بدون</b><span>تسجيل أو إيميل</span></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head">
+      <h2>قبل ما تبدأ</h2>
+    </div>
+    <div class="card">
+      <ol class="tips">
+        <li>جاوب باللي بتعمله فعلاً، مش باللي تتمنى تعمله.</li>
+        <li>أول حاجة تيجي في دماغك غالباً أقرب للإجابة الصح.</li>
+        <li>«محايد» اختيار مقبول، بس ما تختاروش في كل حاجة عشان النتيجة تبقى مفيدة.</li>
+        <li>جاوب لوحدك وانت مرتاح، من غير ما حد يقولك إجابته.</li>
+        <li>النتيجة وصف لتفضيلات، مش حكم عليك ولا على حد تاني.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="sec" id="sec-faq">
+    <div class="sec-head">
+      <h2>أسئلة شائعة</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>الاختبار علمي ومعتمد؟</summary>
+        <p>لأ. الاختبار مبني على أفكار MBTI لكنه أداة للتسلية والتعرف على النفس، مش مقياس علمي معتمد ولا تشخيص. خُد النتيجة كبداية للتفكير في نفسك، مش كحكم نهائي.</p>
+      </details>
+      <details>
+        <summary>هل النتيجة ثابتة طول العمر؟</summary>
+        <p>لأ. التفضيلات بتتغير مع التجارب والمرحلة اللي انت فيها، وممكن تطلع نتيجة مختلفة لو أعدت الاختبار بعد فترة. ده طبيعي ومش غلط في الاختبار.</p>
+      </details>
+      <details>
+        <summary>ليه بتسألني عن بلدي الأول؟</summary>
+        <p>عشان المثال اللي بيظهر تحت كل عبارة يطلع بلهجتك انت، من أمثال وكلام بيومي من بلدك. البلد مش بيأثر على النتيجة، بيأثر على الأمثلة بس.</p>
+      </details>
+      <details>
+        <summary>هل إجاباتي بتتحفظ أو بتتبعت لحد؟</summary>
+        <p>لأ. كل حاجة بتحصل جوه الصفحة على جهازك، ومفيش أي إرسال لأي مكان. أول ما تقفل الصفحة الإجابات بتروح، إلا لو انت نسخت النتيجة بنفسك.</p>
+      </details>
+      <details>
+        <summary> مين عمل الموقع؟</summary>
+        <p>الموقع ده عملو المبرمج: محمود عادل ابو فقير من ال فقير طالب في الازهر.</p>
+      </details>
+      <details>
+        <summary>أقدر أشارك نتيجتي؟</summary>
+        <p>أيوه، فيه زر بينسخ النتيجة كنص تقدر تبعته لأي حد. النص فيه نوعك وشرحه، من غير أي بيانات شخصية.</p>
+      </details>
+      <details>
+        <summary>الوضع الليلي بيفضل محفوظ؟</summary>
+        <p>أيوه. لو غيّرت الوضع الليلي، الصفحة بتفتكر اختيارك المرة الجاية. ولو ما اخترتش، بتمشي على إعداد جهازك.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="sec">
+    <button class="btn btn-primary btn-block" id="cta-bottom" type="button">يلا نبدأ الاختبار</button>
+  </div>
+
+  <div class="footer-note">
+    <span class="i" data-ic="info"></span>
+    <div>الاختبار ده للتسلية والتعرف على النفس، مش تشخيص ولا مقياس علمي معتمد، ومش بديل عن رأي مختص. النتيجة وصف لتفضيلاتك في اللحظة دي، ومفيش نمط أحسن من نمط.</div>
+  </div>
+
+  <footer class="site-foot">
+    <a class="brand" href="#" id="foot-brand">
+      <span class="logo" aria-hidden="true"></span>
+      <span>اختبار الأنماط</span>
+    </a>
+    <div class="foot-lines">
+      <p>· مفيش تسجيل ومفيش إرسال لأي بيانات</p>
+      <p>للتواصل مع المبرمج على واتساب: <a class="wa-link" href="https://wa.me/star15334" target="_blank" rel="noopener">star15334</a></p>
+    </div>
+  </footer>
+</section>
+
+<!-- ================= اختيار البلد ================= -->
+<section class="screen" id="scr-country">
+  <div class="card">
+    <span class="pill"><span class="i" data-ic="globe"></span>خطوة واحدة قبل ما نبدأ</span>
+    <h2 style="font-size:clamp(21px,5.6vw,26px);margin:14px 0 8px">انت منين؟</h2>
+    <p class="small muted" style="margin-bottom:16px">اختار بلدك عشان المثال اللي بيظهر تحت كل عبارة يطلع بلهجتك انت. البلد مش بيغيّر النتيجة، بيغيّر الأمثلة بس.</p>
+    <div class="cgrid" id="country-grid"></div>
+    <p class="small muted" style="margin:14px 0 0">لو بلدك مش في اللستة، اختار الأقرب لك لهجةً.</p>
+  </div>
+  <button class="btn btn-outline btn-block" id="country-back" type="button">رجوع للصفحة الأولى</button>
+</section>
+
+<!-- ================= الأسئلة ================= -->
+<section class="screen" id="scr-quiz">
+  <div class="prog-card">
+    <span class="lab" id="q-count">السؤال 1 من 48</span>
+    <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="48" aria-valuenow="0" aria-label="تقدم الاختبار" id="q-bar"><span id="q-fill"></span></div>
+    <span class="pct" id="q-pct">0%</span>
+  </div>
+
+  <div class="qcard">
+    <span class="pill" id="q-pill">محور الطاقة</span>
+    <p class="qtext" id="q-text">…</p>
+    <p class="qex" id="q-ex"></p>
+  </div>
+
+  <div class="opts" id="q-opts"></div>
+  <p class="hint">جاوب باللي أقرب لك عادةً، مش باللي تتمنى تكون.</p>
+</section>
+
+<!-- ================= النتيجة ================= -->
+<section class="screen" id="scr-result">
+  <div class="done"><span class="i" data-ic="check"></span>تم إنهاء الاختبار، ودي نتيجتك</div>
+
+  <div class="card" id="rcard">
+    <div class="rhead">
+      <span class="pill">نتيجتك هي:</span>
+      <div class="code4" id="r-code"></div>
+      <h1 class="rname" id="r-name"></h1>
+      <p class="rtag" id="r-tag"></p>
+      <p class="rdesc" id="r-desc"></p>
+    </div>
+
+    <div class="quick">
+      <div class="qbox good">
+        <div class="qb-head"><span class="i" data-ic="star"></span>نقاط قوتك</div>
+        <ul id="r-strong"></ul>
+      </div>
+      <div class="qbox warn">
+        <div class="qb-head"><span class="i" data-ic="alert"></span>حاجات تحتاج انتباهك</div>
+        <ul id="r-weak"></ul>
+      </div>
+    </div>
+
+    <div class="sect">
+      <h3><span class="i" data-ic="users"></span>مع الناس</h3>
+      <p id="r-people"></p>
+    </div>
+    <div class="sect">
+      <h3><span class="i" data-ic="book"></span>في الدراسة والشغل</h3>
+      <p id="r-work"></p>
+    </div>
+
+    <div class="axes" id="r-axes"></div>
+    <div id="r-note"></div>
+  </div>
+
+  <div class="r-actions">
+    <button class="btn btn-primary" id="btn-copy" type="button"><span class="i" data-ic="copy"></span>انسخ النتيجة</button>
+    <button class="btn btn-soft" id="btn-retake" type="button"><span class="i" data-ic="refresh"></span>أعد الاختبار</button>
+  </div>
+  <button class="btn btn-outline btn-block" id="btn-change-country" type="button" style="margin-top:9px">غيّر البلد وجرّب بلهجة تانية</button>
+
+  <div class="footer-note">
+    <span class="i" data-ic="info"></span>
+    <div>الاختبار للتسلية والتعرف على النفس، مش تشخيص ولا مقياس علمي معتمد. النتيجة وصف لتفضيلاتك في اللحظة دي، ومفيش نمط أحسن من نمط.</div>
+  </div>
+</section>
+
+</div>
+
+<!-- شريط السابق/التالي (خارج الشاشات عشان يفضل ملزوق تحت) -->
+<div class="qfoot">
+  <div class="qfoot-in">
+    <button class="btn btn-outline" id="btn-prev" type="button"><span class="i"></span>السابق</button>
+    <button class="btn btn-primary" id="btn-next" type="button" disabled>التالي</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+
+/* 48 عبارة: 12 لكل محور، 6 لكل قطب.
+   الترتيب: كل أربع عبارات محور واحد من كل محور، والقطب بيتبدل كل دورة. */
+var QUESTIONS = [
+  ["E", "أرتاح أكتر لما أكون وسط ناس وحركة."],
+  ["S", "بثق أكتر في اللي شفته وجربته بنفسي."],
+  ["T", "قراراتي بتمشي ورا المنطق أكتر من الإحساس."],
+  ["J", "بحب أعرف خطتي قبل ما أبدأ."],
+
+  ["I", "محتاج وقت لوحدي عشان أرتاح فعلاً."],
+  ["N", "دماغي بيروح للاحتمالات والأفكار الكبيرة بسرعة."],
+  ["F", "مشاعر الناس بتأثر في قراري حتى لو المنطق قال حاجة تانية."],
+  ["P", "بفضّل أسيب خياراتي مفتوحة لحد آخر لحظة."],
+
+  ["E", "بحب أبدأ الكلام وأعرّف نفسي الأول."],
+  ["S", "بحب الخطوات الواضحة والتفاصيل العملية."],
+  ["T", "لما حد يشتكي، أول حاجة بفكر فيها هي الحل."],
+  ["J", "القوائم والمواعيد النهائية بتريحني."],
+
+  ["I", "بفضّل محادثة عميقة مع شخص واحد على مجموعة كبيرة."],
+  ["N", "بحب الأنماط والروابط اللي مش كل الناس بتشوفها."],
+  ["F", "بحس بمزاج اللي قدامي قبل ما يتكلم."],
+  ["P", "الخطط المرنة أحلى عندي من الجدول المتحدد."],
+
+  ["E", "أفكاري بتوضح أكتر لما أتكلم فيها بصوت عالي."],
+  ["S", "ببدأ من الواقع والحقائق، وبعدين أفكر في الاحتمالات."],
+  ["T", "بقدر أقول رأيي بصراحة حتى لو مش عاجب حد."],
+  ["J", "بحس بالراحة لما كل حاجة تكون متحددة ومحسومة."],
+
+  ["I", "بفكر كويس قبل ما أتكلم، ويمكن أفضل ساكت بره الموقف."],
+  ["N", "بسأل «ليه» و«لو حصل كذا» أكتر من «إزاي بالتفصيل»."],
+  ["F", "صعب عليا أقول «لأ» لحد محتاج."],
+  ["P", "بقدر أشتغل كويس تحت ضغط الوقت."],
+
+  ["E", "بعد يوم طويل مع ناس، طاقتي بتزيد مش بتقل."],
+  ["S", "التعليمات خطوة بخطوة بتريحني."],
+  ["T", "العدل والاتساق أهم عندي من مراعاة مشاعر الناس في اللحظة."],
+  ["J", "بحب أقفل الموضوع وأخلصه بدل ما أسيبه مفتوح."],
+
+  ["I", "الاجتماعات والمناسبات الكتيرة بتستهلك طاقتي."],
+  ["N", "الروتين بيملّني بسرعة، وبحتاج تجديد."],
+  ["F", "التناغم في الفريق أهم عندي من إن رأيي يكسب."],
+  ["P", "بغيّر طريقتي بسرعة لو ظهر في النص حاجة أحسن."],
+
+  ["E", "لما أقابل ناس جديدة بحس إني بستمد طاقة منهم."],
+  ["S", "بلاحظ التفاصيل اللي الناس بتعدي عليها."],
+  ["T", "بقيس الأمور بالنتيجة، مش بالنيات."],
+  ["J", "بحب أخطط للرحلة قبلها بأيام."],
+
+  ["I", "بحب أشتغل في مكان هادي بعيد عن الكلام والحركة."],
+  ["N", "بحب أفكر في اللي ممكن يحصل بعد سنين."],
+  ["F", "مشاعر الناس بتوصلني كأنها حصلت لي."],
+  ["P", "بحب أكتشف المكان من غير خريطة."],
+
+  ["E", "بحب أشتغل في مكان فيه ناس حواليا حتى لو مش بشتغل معاهم."],
+  ["S", "بحب الشغل اللي فيه خطوات محددة ونتيجة واضحة."],
+  ["T", "بحب الحل اللي ماسك فعلاً، حتى لو مش عاجب كل الناس."],
+  ["J", "بحس بالقلق لو الموضوع سايب من غير قرار."],
+
+  ["I", "الخروجة الكبيرة بتاخد مني طاقة أكبر من اللي بتديهاني."],
+  ["N", "بحب أربط الحاجات اللي بتحصل ببعض عشان أشوف النمط."],
+  ["F", "بقدر أتنازل عن حقي عشان ما يزعلش حد."],
+  ["P", "الجداول المتحددة بتخليني أحس إني مقيّد."]
+];
+
+/* المحاور: theme بيربط المحور بمجموعة الأمثلة في كل بلد */
+var AXES = [
+  { id: "EI", a: "E", b: "I", aName: "انبساط", bName: "انطواء", tie: "I", theme: "social", pill: "محور الطاقة" },
+  { id: "SN", a: "S", b: "N", aName: "واقع", bName: "حدس", tie: "N", theme: "detail", pill: "محور المعلومات" },
+  { id: "TF", a: "T", b: "F", aName: "تفكير", bName: "إحساس", tie: "F", theme: "heart", pill: "محور القرار" },
+  { id: "JP", a: "J", b: "P", aName: "حسم", bName: "مرونة", tie: "P", theme: "plan", pill: "محور التنظيم" }
+];
+
+/* عائلات الأنماط وألوانها */
+var GROUPS = {
+  NT: { tint: "#eeeaff", tone: "#5b47e0", label: "المحللون", who: "عقل وتحليل واستراتيجية" },
+  NF: { tint: "#e6f6ef", tone: "#12855f", label: "المثاليون", who: "معنى وإحساس وناس" },
+  SJ: { tint: "#e8f1fc", tone: "#1f6ec4", label: "المنظمون", who: "نظام ومسؤولية واستقرار" },
+  SP: { tint: "#fdf0dd", tone: "#b8690c", label: "المغامرون", who: "حركة وتجربة وحل عملي" }
+};
+
+var GROUP_ORDER = ["NT", "NF", "SJ", "SP"];
+
+function groupOf(code) {
+  var sn = code.charAt(1), tf = code.charAt(2), jp = code.charAt(3);
+  if (sn === "N") return tf === "T" ? "NT" : "NF";
+  return jp === "J" ? "SJ" : "SP";
+}
+
+/* ================= البلدان واللهجات =================
+   كل بلد عنده أربع مجموعات أمثلة، واحدة لكل محور:
+   social (E/I) · detail (S/N) · heart (T/F) · plan (J/P) */
+var COUNTRIES = [
+
+{ id: "eg", name: "مصر", dialect: "مصري", lines: {
+  social: [
+    "زي ما تنزل تشتري حاجة من البقالة وتسلم على نص الشارع في الطريق.",
+    "زي لما تقعد على القهوة مع صحابك ساعتين، وترجع البيت محتاج تقعد لوحدك ساعة.",
+    "زي اللي بيقول «أنا مش بحب الكلام الكتير»، وبعدها يقعد يحكي لحد الفجر.",
+    "مثل: «إيد واحدة ما تسقفش»."
+  ],
+  detail: [
+    "زي اللي بيقرا العقد كلمة كلمة قبل ما يمضي، ويقول: فيه حاجة مش واضحة هنا.",
+    "زي ما تشرح لحد الطريق، فتقوله: خُش الشارع التالت، وبعد الجامع بشوية على إيدك اليمين.",
+    "زي اللي بيبص على الفاتورة ويطلع فيها غلطة خمسة جنيه."
+  ],
+  heart: [
+    "زي لما صاحبك يحكيلك مشكلة، فتسمعه للآخر وبعدين تسأله: تحب حد يساعدك بحل، ولا خلاص؟",
+    "زي اللي بيقول رأيه بصراحة في مجلس، وبعدها يحس إنه ضايق حد.",
+    "زي ما حد يزعل منك وانت مش فاهم ليه، فتقعد تسأله وتفهم في إيه."
+  ],
+  plan: [
+    "زي اللي بيعمل جدول للمذاكرة بالورقة والقلم قبل ما يفتح الكتاب.",
+    "زي ما تطلع مشوار من غير خطة، وتكتشف مكان أحلى في الطريق.",
+    "زي اللي بيجهّز هدوم الخروجة من بدري، والتاني بيقرر وهو خارج من الباب."
+  ]
+}},
+
+{ id: "sa", name: "السعودية", dialect: "سعودي", lines: {
+  social: [
+    "لمن تقعد في الديوانية ويجيك واحد ما تعرفه، وبعد نص ساعة تحس إنكم أصحاب من سنين.",
+    "لمن يجيك ضيوف بلا موعد، وتلقى نفسك مرتاح معاهم أكثر من اللي عندهم موعد.",
+    "لمن تمر على المجمع تشتري شي واحد، وتوقف تسلم على ثلاث وتاخذ لك ساعة."
+  ],
+  detail: [
+    "لمن تروح للورشة وتقول للميكانيكي: وش صار بالضبط؟ أبغى أعرف كل خطوة.",
+    "لمن تقرا العقد قبل ما توقّع وتلقى سطر ما أحد انتبه له.",
+    "لمن تراجع الفاتورة وتلقى عشرين ريال زايدة، وتقعد تدور من وين جت."
+  ],
+  heart: [
+    "لمن صاحبك يشتكي لك، وتقعد تفكر له حل وهو بس يبي أحد يسمعه.",
+    "لمن تقول رأيك بصراحة في مجلس، وتلقى الجو تغيّر بعدها.",
+    "لمن أحد يزعل منك وأنت ما تدري، وتقعد تسأله وتطمنه."
+  ],
+  plan: [
+    "لمن تحط خطة للويكند يوم الأربعاء، ويوم الخميس يتغير كل شي.",
+    "لمن تطلع للبر بلا خطة، وتكتشف مكان أحلى في الطريق.",
+    "لمن تجهز أغراضك من الليل عشان تطلع بدري، وتلقى نفسك تأخرت."
+  ]
+}},
+
+{ id: "ae", name: "الإمارات", dialect: "إماراتي", lines: {
+  social: [
+    "لمن تلس في الجلسة وما تعرف حد، وعقب ساعة تكون تعرفت على كل واحد فيها.",
+    "لمن تظهر من الدوام وتقول «ما بطالع اليوم»، وتلقى عمرك في المول مع الربع.",
+    "لمن تقول ما أحب الزحمة، وتلقى عمرك أول واحد في العزيمة."
+  ],
+  detail: [
+    "لمن حد يشرح لك شي ويقول «لا تدخل في التفاصيل»، وأنت تبغي تعرف كل خطوة.",
+    "لمن تخلص شغلة وتقعد تراجعها مرة ومرتين قبل ما تسلمها.",
+    "لمن تراجع الحساب وتلقى درهم ناقص، وتقعد تدور عليه."
+  ],
+  heart: [
+    "لمن صاحبك يفضفض لك، وتقعد تفكر له حل وهو بس يبا حد يسمعه.",
+    "لمن تقول رايك بصراحة وتلقى الجو تغيّر.",
+    "لمن حد يزعل منك وأنت ما تدري، وتقعد تطمنه وتسأله شو صار."
+  ],
+  plan: [
+    "لمن تخطط للويكند من بدري، ويوم الخميس يتغير كل شي.",
+    "لمن تطلع بلا خطة وتكتشف مكان أحلى في الطريق.",
+    "لمن تجهز أغراضك من الليل عشان تطلع بدري، وتوصل متأخر."
+  ]
+}},
+
+{ id: "kw", name: "الكويت", dialect: "كويتي", lines: {
+  social: [
+    "الجمعية تعرّفك على نص الفريج: تدخل تشتري خبز، وتطلع بعد نص ساعة سلام وسوالف.",
+    "الديوانية امتحان: تقعد ساكت أول نص ساعة، وتالي تلقى عمرك تتحچى مع الكل.",
+    "تقول ما أحب العزايم، وتلقاك أول واحد ياصل."
+  ],
+  detail: [
+    "تدقق في الحساب سطر سطر، وتلقى دينار ناقص، وتقعد تدور عليه.",
+    "قبل ما توقّع ورقة تقراها مرتين، وتلقى بند ما أحد انتبه له.",
+    "تشتري جهاز وتقعد تقرا الكتالوج كله قبل ما تشغله."
+  ],
+  heart: [
+    "صاحبك يفضفض، وتقعد تفكر له حل، وهو بس يبا حد يسمعه.",
+    "تقول رايك بصراحة، وتلقى الجو تغيّر، وتقول: عاد أنا قلت اللي أشوفه.",
+    "واحد يزعل منك وما يقولك، وتقعد تسأله: شفيك؟"
+  ],
+  plan: [
+    "تخطط للويكند من الأربعاء، والخميس يتغير كل شي.",
+    "تطلع بلا خطة، وتلقى مكان أحلى في الطريق.",
+    "تجهز أغراضك من الليل، وتوصل متأخر."
+  ]
+}},
+
+{ id: "qa", name: "قطر", dialect: "قطري", lines: {
+  social: [
+    "سوق واقف يعلّمك إن السوالف جزء من المشوار، ما تخلص بسرعة.",
+    "تقعد في المجلس وما تعرف نص اللي فيه، وتطلع وانت تعرفهم كلهم.",
+    "تقول ما أحب الزحمة، وتلقى عمرك في نص العزيمة."
+  ],
+  detail: [
+    "أحد يشرح لك شي ويقول «لا تدقق»، وانت تبغي تعرف كل خطوة.",
+    "تراجع الفاتورة وتلقى مبلغ ناقص وتقعد تدور عليه.",
+    "تقرا الورقة قبل ما توقّع وتلقى سطر ما أحد انتبه له."
+  ],
+  heart: [
+    "أمك تحكي لك سالفة قديمة، وتقعد تسمعها للآخر وانت في بالك شغلك.",
+    "تقول رايك بصراحة، وتلقى الجو تغيّر.",
+    "أحد يزعل منك وانت ما تدري، وتقعد تطمنه."
+  ],
+  plan: [
+    "تخطط للرحلة بالتفصيل، وتالي تكتشف إن الطريق مسكر.",
+    "تمشي الكورنيش بلا خطة، وتلقى مكان أحلى من اللي كنت بتحسب له.",
+    "تجهز أغراضك من الليل عشان تطلع بدري، وتوصل متأخر."
+  ]
+}},
+
+{ id: "bh", name: "البحرين", dialect: "بحريني", lines: {
+  social: [
+    "الفريج يعرفك: تدخل المقهى وما تعرف أحد، وتطلع وانت تعرف الكل.",
+    "تقول ما أحب السوالف، وتلقاك أول واحد يسولف.",
+    "تشتري غرض واحد من السوق، وترجع بعد ساعتين وانت لسه تحچي."
+  ],
+  detail: [
+    "تقرا الورقة قبل ما توقّع، وتلقى بند ما أحد انتبه له.",
+    "تراجع الحساب وتلقى مبلغ ناقص وتقعد تدور عليه.",
+    "تشوف غلطة صغيرة في شغل حد، وتقوله عليها."
+  ],
+  heart: [
+    "صاحبك يحچي لك عن مشكلته، وانت توّك تفكر في الحل، وهو لسه يحچي.",
+    "تقول رايك بصراحة في الجلسة، وتلقى الصمت عمّ المكان.",
+    "تسكت عن حقك عشان الجلسة ما تتوتر."
+  ],
+  plan: [
+    "تسوي جدول للويكند، ويوم الخميس ينقلب كل شي.",
+    "تمشي بلا خطة وتلقى مكان أحلى في الطريق.",
+    "تحط أغراضك جنب الباب من الليل، وتطلع الصبح وانت ناسي نصها."
+  ]
+}}
+
+,
+{ id: "om", name: "عُمان", dialect: "عماني", lines: {
+  social: [
+    "في السوق تدخل تشتري شي، وتقعد تسلم على الناس نص ساعة قبل ما توصل للدكان.",
+    "تقول ما أحب الهدرة، وتو تخلص القهوة تكون هدرت ساعة.",
+    "تطلع من العزيمة تعبان، وترجع البيت تبا تسكت ساعتين."
+  ],
+  detail: [
+    "أحد يشرح لك شي ويقول ما تحتاج التفاصيل، وانت تبغي تعرف كل خطوة.",
+    "تقرا الورقة قبل ما توقّع وتلقى بند ما أحد انتبه له.",
+    "تشوف غلطة صغيرة في ورقة وتقعد تتأكد منها قبل ما تسلمها."
+  ],
+  heart: [
+    "صاحبك يجيك مهموم، وتقعد تفكر له حل، وهو بس يبا حد يسمعه.",
+    "تشرح لصاحبك إن خطته فيها مشكلة، ويسكت ويقول: خلاص بنشوف.",
+    "أحد يزعل منك وانت ما تدري، وتقعد تسأله شو صار."
+  ],
+  plan: [
+    "تكتب خطة للويكند على الورق، وتلقى نصها ما صار.",
+    "تطلع للوادي بلا خطة، وتلقى مكان أحلى في الطريق.",
+    "تطلع بدري، وتوصل بعد الوقت عشان وقفت تسلم على واحد في الطريق."
+  ]
+}},
+
+{ id: "jo", name: "الأردن", dialect: "أردني", lines: {
+  social: [
+    "تنزل على المقهى تحكي مع الشباب ساعتين، وترجع وانت حاسس إنك أخدت طاقة.",
+    "تخلص يوم كامل مع ناس، وانت حاسس إنك محتاج يوم تاني تقعد فيه لوحدك.",
+    "حد يقابلك أول مرة ويقولك «انت زلمة اجتماعي»، وانت أصلاً كنت ساكت نص الجلسة."
+  ],
+  detail: [
+    "حد يشرحلك شي ويقول «لا تدقق»، وانت بدك تعرف كل خطوة.",
+    "تقرا العقد قبل ما توقع، وتلاقي بند ما حد انتبه له.",
+    "تراجع الحساب وتلاقي دينار ناقص وتقعد تدور من وين."
+  ],
+  heart: [
+    "صاحبك يفضفضلك، وانت بتقعد تفكرله بحل، وهو بس بدو حد يسمعه.",
+    "تقول رأيك بصراحة، وتلاقي الصمت عمّ الجلسة.",
+    "تعتذر بسرعة عشان ما يزعل حد، حتى لو ما كنت غلطان."
+  ],
+  plan: [
+    "تحط خطة للويكند، ويوم الخميس يتغير كل شي.",
+    "تطلع بلا خطة، وتلاقي مكان أحلى في الطريق.",
+    "تطلع بدري عشان توصل في الوقت، وتوصل متأخر عشان وقفة على القهوة."
+  ]
+}},
+
+{ id: "iq", name: "العراق", dialect: "عراقي", lines: {
+  social: [
+    "تگعد بالمقهى وما تعرف أحد، وبعد ساعة تكون تعرفت على نص المقهى.",
+    "تگول ما أحب الهدرة، وتلگى نفسك تهدر ساعتين.",
+    "تطلع من العزيمة وتگول خلاص تعبت، وتگعد للساعة ثلاث."
+  ],
+  detail: [
+    "تشتري جهاز مستعمل وتقعد تفحص كل شي قبل ما تدفع.",
+    "تگره العقد قبل ما توقّع وتلگى بند ما أحد انتبه له.",
+    "تراجع الحساب وتلگى مبلغ ناقص وتگعد تدور عليه."
+  ],
+  heart: [
+    "صاحبك يجيك مهموم، وتگعد تفكرله بحل وهو بس يريد حد يسمعه.",
+    "تگول رايك بصراحة وتلگى الجو تغير.",
+    "واحد يزعل منك وتگعد تسأله شصار، وهو يگول ماكو شي."
+  ],
+  plan: [
+    "تحط خطة للويكند وتتغير آخر لحظة.",
+    "تطلع بلا خطة وتلگى مكان أحلى بالطريق.",
+    "تجهز أغراضك من الليل وتوصل متأخر."
+  ]
+}},
+
+{ id: "ma", name: "المغرب", dialect: "مغربي", lines: {
+  social: [
+    "فالطرامواي كتلقى راسك كتسمع حكاية كاملة من واحد ما كتعرفوش.",
+    "كتقول ما كنحبش الهضرة، وكتبدا تهضر ساعتين.",
+    "كتخرج من الجامعة عيان، وكتحتاج شي نهار بوحدك باش ترتاح."
+  ],
+  detail: [
+    "شي واحد كيشرح ليك وكيقول ما تدققش، ونتا باغي تعرف كل خطوة.",
+    "كتقرا الورقة قبل ما توقع، وكتلقى بند حتى حد ما شافو.",
+    "كتراجع الحساب وكتلقى دراهم ناقصة وكتقعد تقلب عليهم."
+  ],
+  heart: [
+    "صاحبك كيجي مهموم، ونتا كتبدا تفكر ليه فحل، وهو غير باغي شي حد يسمعو.",
+    "كتقول رايك بصراحة، وكتلقى الجو تبدل.",
+    "شي حد كيزعف منك ونتا ما عارف علاش، وكتقعد تسولو."
+  ],
+  plan: [
+    "كتحط خطة للويكاند، وكتتبدل كلشي نهار الخميس.",
+    "كتخرج بلا خطة، وكتلقى بلاصة أحسن فالطريق.",
+    "كتوجد حوايجك من الليل، وكتوصل متأخر."
+  ]
+}},
+
+{ id: "dz", name: "الجزائر", dialect: "جزائري", lines: {
+  social: [
+    "في الحومة كي تعرف الكل: كتخرج تشري خبز وكتولي بعد ساعة.",
+    "كي تقول ما نحبش الهدرة، وكتبدا تهدر ساعتين.",
+    "كي تخلص نهار كامل مع الناس، وكي تحس بلي طاقتك خلصت."
+  ],
+  detail: [
+    "كي يشرحلك واحد حاجة ويقولك ما تدققش، ونتا تحب تعرف كل خطوة.",
+    "كي تشري حاجة مستعملة، وكي تفحصها مليح قبل ما تخلص.",
+    "كي تراجع الحساب وكي تلقى دراهم ناقصة وكي تقعد تقلب عليهم."
+  ],
+  heart: [
+    "صاحبك كيجي مهموم، ونتا تبدا تفكر ليه في حل، وهو غير حاب واحد يسمعو.",
+    "كي تقول رايك بصراحة، وكي تلقى الجو تبدل.",
+    "كي يزعف منك واحد ونتا ما عارف علاش، وكي تقعد تسقسي."
+  ],
+  plan: [
+    "كي تحط جدول للمراجعة قبل الامتحانات، وكي تلقى راسك كتقرا غير في اللي يعجبك.",
+    "كي تخرج بلا خطة، وكي تلقى بلاصة أحسن في الطريق.",
+    "كي تقول دوك نروح، وكي توصل بعد ساعة."
+  ]
+}},
+
+{ id: "tn", name: "تونس", dialect: "تونسي", lines: {
+  social: [
+    "في القهوة، كي تقعد برشة وتلقى روحك تهدر مع الكل، حتى اللي ما تعرفهمش.",
+    "كي تقول ما نحبش الهدرة، وكي تبدا تهدر ساعتين.",
+    "كي تخلص نهار كامل مع الناس، وكي تحتاج نهار وحدك باش ترتاح."
+  ],
+  detail: [
+    "كي يفسرلك واحد حاجة ويقلك ما تدققش، ونتي تحب تعرف كل خطوة.",
+    "كي تقرا الورقة قبل ما توقع، وكي تلقى بند حتى حد ما شافو.",
+    "كي تحسب مصروف الشهر، وكي تلقى فرق وكي تقعد تقلب عليه."
+  ],
+  heart: [
+    "صاحبك كيجي مهموم، ونتي تبدا تفكرلو في حل، وهو غير يحب حد يسمعو.",
+    "كي تقول الحقيقة لصاحبك، وكي يسكت ويولي.",
+    "كي يزعف منك واحد ونتي ما تعرفش علاش، وكي تقعد تسألو."
+  ],
+  plan: [
+    "كي تحط جدول للمراجعة قبل الامتحانات، وكي تلقى روحك تقرا غير اللي يعجبك.",
+    "كي تقرر تخرج في اللحظة، وكي تلقى كل شيء محلول.",
+    "كي تقول توّا نمشي، وكي توصل بعد ساعة."
+  ]
+}}
+
+,
+{ id: "ly", name: "ليبيا", dialect: "ليبي", lines: {
+  social: [
+    "تقعد في المقهى وما تعرف حد، وبعد نص ساعة تكون تعرفت على الكل.",
+    "تقول ما نحبش الهدرة، وتلقى روحك تهدر هلبا.",
+    "تخلص نهار كامل مع الناس، وتحتاج نهار وحدك باش ترتاح."
+  ],
+  detail: [
+    "واحد يشرحلك حاجة ويقولك ما تدققش، وانت تحب تعرف كل خطوة.",
+    "تقرا الورقة قبل ما توقع، وتلقى بند حتى حد ما شافه.",
+    "تراجع الحساب وتلقى دينار ناقص وتقعد تقلب عليه."
+  ],
+  heart: [
+    "صاحبك يجي مهموم، وانت تبدا تفكرلو في حل، وهو غير يحب حد يسمعو.",
+    "تقول رايك بصراحة، وتلقى حد قام من الجلسة.",
+    "واحد يزعل منك وانت ما تعرف علاش، وتقعد تسألو."
+  ],
+  plan: [
+    "تحط خطة للويكاند، وتتبدل آخر لحظة.",
+    "تطلع بلا خطة، وتلقى بلاصة أحسن في الطريق.",
+    "توا نمشي، وتوصل بعد ساعة."
+  ]
+}},
+
+{ id: "sd", name: "السودان", dialect: "سوداني", lines: {
+  social: [
+    "تقعد في القهوة وما تعرف حد، وبعد شوية تكون تعرفت على الكل.",
+    "تقول ما بحب الهضرة، وتلقى روحك بتهدر ساعتين.",
+    "تخلص يوم كامل مع الناس، وتحتاج يوم وحدك عشان ترتاح."
+  ],
+  detail: [
+    "واحد يشرح ليك حاجة ويقول ليك ما تدقق، وانت عايز تعرف كل خطوة.",
+    "تقرا الورقة قبل ما توقع، وتلقى بند ما انتبه ليه زول.",
+    "تراجع الحساب وتلقى قرش ناقص وتقعد تقلب عليه."
+  ],
+  heart: [
+    "صاحبك يجيك مهموم، وانت تقعد تفكر ليه في حل، وهو بس عايز زول يسمعو.",
+    "تقول رايك بصراحة، وتلقى الجو تبدل.",
+    "زول يزعل منك وانت ما عارف علاش، وتقعد تسألو."
+  ],
+  plan: [
+    "تحط خطة للويكند، وتتغير آخر لحظة.",
+    "تطلع بلا خطة، وتلقى مكان أحسن في الطريق.",
+    "تجهز حوايجك من الليل، وتوصل متأخر."
+  ]
+}},
+
+{ id: "ye", name: "اليمن", dialect: "يمني", lines: {
+  social: [
+    "في المقيل تقعد مع ناس ما تعرفهم، وتطلع وانت تعرفهم كلهم.",
+    "تقول ما أحب الهدرة، وتلقى نفسك تهدر ساعتين.",
+    "تخلص يوم كامل مع ناس، وتحتاج يوم وحدك عشان ترتاح."
+  ],
+  detail: [
+    "واحد يشرح لك حاجة ويقول ما تدقق، وانت تريد تعرف كل خطوة.",
+    "تقرا الشرط الصغير في الورقة، وتلقى فيه مبلغ زايد.",
+    "تراجع الحساب وتلقى ريال ناقص وتقعد تدور عليه."
+  ],
+  heart: [
+    "صاحبك يجيك مهموم، وتقعد تفكر له حل، وهو بس يريد حد يسمعه.",
+    "تقول رايك بصراحة، وتلقى الجلسة سكتت.",
+    "واحد يزعل منك وانت ما تدري، وتقعد تسأله."
+  ],
+  plan: [
+    "تحدد للويكند ثلاث حاجات، وتخلص حاجة وحدة.",
+    "تطلع بلا خطة، وتلقى نفسك في مكان ما حسبت له.",
+    "تحدد وقت الطلعة من الليل، وتطلع بعد الظهر."
+  ]
+}},
+
+{ id: "sy", name: "سوريا", dialect: "سوري", lines: {
+  social: [
+    "تقعد على المقهى وما تعرف حد، وبعد ساعة تكون تعرفت على نص الجلسة.",
+    "تقول ما بحب الهضرة، وتلقى حالك بتحكي ساعتين.",
+    "تخلص نهار كامل مع ناس، وتحتاج نهار لحالك حتى ترتاح."
+  ],
+  detail: [
+    "حد يشرحلك شي ويقول ما تدقق، وانت بدك تعرف كل خطوة.",
+    "تقرا الورقة قبل ما توقّع، وتلقى بند ما حد انتبه له.",
+    "تراجع الحساب وتلاقي ليرة ناقصة وتقعد تدور عليها."
+  ],
+  heart: [
+    "صاحبك يفضفضلك، وانت بتقعد تفكرلو بحل، وهو بس بدو حد يسمعه.",
+    "تقول رأيك بصراحة، وتلاقي الجو تغير.",
+    "حد يزعل منك وانت ما عارف ليش، وتقعد تسأل وتطمن."
+  ],
+  plan: [
+    "تحط خطة للويكند، ويتغير كل شي يوم الخميس.",
+    "تمشي بلا خطة، وتقرر تروح مكان ما كنت مفكر فيه.",
+    "تحط منبه قبل الطلعة بساعة، وتقوم بعدها بنص ساعة."
+  ]
+}},
+
+{ id: "lb", name: "لبنان", dialect: "لبناني", lines: {
+  social: [
+    "بتقعد بالمقهى وما بتعرف حدا، وبعد ساعة بتكون صرت تعرف الكل.",
+    "بتقول ما بحب الهضرة، وبتلاقي حالك عم تحكي ساعتين.",
+    "بترجع من الشغل عصران وبتحتاج ساعة لحالك قبل ما تحكي مع حدا."
+  ],
+  detail: [
+    "حد بيشرحلك شي وبيقول ما تدقق، وانت بدك تعرف كل خطوة.",
+    "بتقرا العقد قبل ما توقّع، وبتلاقي بند ما حدا انتبه له.",
+    "بتشتري شي أونلاين وبتقارن المواصفات كلها قبل ما تدفع."
+  ],
+  heart: [
+    "صاحبك بيفضفضلك، وانت بتقعد تفكرلو بحل، وهو بس بدو حدا يسمعه.",
+    "بتقول رأيك بصراحة، وبتلاقي الجو تغير.",
+    "حد بيزعل منك وانت ما عارف ليش، وبتقعد تسأل وتطمن."
+  ],
+  plan: [
+    "بتخطط للويكند، وبيوم الخميس بيتغير كل شي.",
+    "بتطلع بلا خطة، وبتلاقي مكان أحلى بالطريق.",
+    "بتجهز أغراضك من الليل، وبتوصل متأخر."
+  ]
+}},
+
+{ id: "ps", name: "فلسطين", dialect: "فلسطيني", lines: {
+  social: [
+    "في الحارة بتعرف الكل: بتطلع تجيب خبز وبتوصل بعد ساعة.",
+    "بتقول ما بحب الهضرة، وبتلاقي حالك بتحكي ساعتين.",
+    "بتخلص نهار كامل مع ناس، وبتحتاج نهار لحالك حتى ترتاح."
+  ],
+  detail: [
+    "حد يشرحلك شغلة وبيقول ما تدقق، وانت بدك تعرف كل تفصيلة.",
+    "بتقرا الورقة قبل ما توقّع، وبتلاقي بند ما حدا انتبه له.",
+    "بتراجع الحساب وبتلاقي شيكل ناقص وبتقعد تدور عليه."
+  ],
+  heart: [
+    "الجار بيحكيلك همه، وانت بتسمع، وبتنسى إنك كنت مستعجل.",
+    "بتقول رأيك بصراحة، وبتلاقي الصمت عمّ الجلسة.",
+    "بتعتذر بسرعة حتى لو ما كنت غلطان، عشان ما يزعل حدا."
+  ],
+  plan: [
+    "بتسوي جدول للويكند، وبيوم الخميس بينقلب كل شي.",
+    "بتطلع بلا خطة، وبتقرر تمشي على طول الطريق.",
+    "بتجهز أغراضك من الليل، وبتنسى نصها في البيت."
+  ]
+}}
+];
+
+var PROFILES = {
+
+  INTJ: {
+    name: "العقل المدبر",
+    tag: "استراتيجي بيفكر على المدى الطويل",
+    desc: "بتبني في دماغك صورة كاملة للموضوع قبل ما تتحرك، وبتحب تخطط لبعيد مش بس لليوم. رأيك في الأمور بيطلع من تحليل هادي، مش من حماس اللحظة. مستقل في تفكيرك، وبتشتغل أحسن لوحدك أو مع قلة بتفهمك.",
+    strong: [
+      "بيشوف الصورة الكبيرة والخطوة الجاية قبل ما حد يلاحظها",
+      "بيتعلم بسرعة لو الموضوع شدّه فعلاً",
+      "بيمشي ورا خطته لحد الآخر من غير ما يتشتت",
+      "صادق في رأيه، وبيقول اللي بيفكر فيه"
+    ],
+    weak: [
+      "ممكن يبان بارد أو متكبر وهو مش قاصد",
+      "بيفترض إن الناس شايفين اللي هو شايفه",
+      "صعب عليه يستقبل نقد على فكرته"
+    ],
+    people: "محتاج مساحة، ومش بيفتح قلبه بسرعة. لما يثق في حد بيبقى وفي وطويل البال معاه. بيتضايق من الاجتماعات اللي مالهاش هدف واضح.",
+    work: "بيشتغل أحسن لما يكون قدامه مشكلة محتاجة حل وتفكير، ومعاه وقت يكمل لوحده. في المذاكرة، خطة واضحة وأهداف صغيرة أقرب له من المراجعة العشوائية."
+  },
+
+  INTP: {
+    name: "المفكّر",
+    tag: "عنده دايماً سؤال تاني",
+    desc: "دماغك ما بتبطلش شغل. بتحب تفكك الفكرة وتشوفها من كل ناحية قبل ما توصل لرأي، وعندك حس داخلي بالمنطق. لو حاجة مش مقنعة، مش هتسلم بيها لمجرد إن الكل مقتنع.",
+    strong: [
+      "تحليل دقيق وبيلاحظ التناقض بسرعة",
+      "فضول عالي، وبيتعلم مجالات جديدة بسهولة",
+      "مرن في أفكاره ومستعد يغيّر رأيه لو ظهر دليل",
+      "مستقل، ومش محتاج حد يوافق عليه"
+    ],
+    weak: [
+      "بيبدأ حاجات كتير وما يكمّلش",
+      "بيروح في التفاصيل وينسى الوقت",
+      "ممكن يبان غير مبالٍ بمشاعر الناس"
+    ],
+    people: "بيحب الكلام اللي فيه فكرة، مش الكلام عن الناس. محتاج وقت عشان يرد، وده مش رفض ولا زهق. بيفضّل صاحب واحد بيفهمه على عشرة معارف.",
+    work: "بيبدع في المشاكل النظرية والبحث، وبيكره الروتين والقواعد اللي مالهاش سبب. المذاكرة أقرب له لو في مشروع أو سؤال شدّه، مش حفظ صفحة صفحة."
+  },
+
+  ENTJ: {
+    name: "القائد",
+    tag: "بيحوّل الكلام لفعل",
+    desc: "بتشوف الهدف وتمشي عليه، وبتعرف تجمّع الناس حواليه. عندك قدرة على تنظيم الموقف وأخذ القرار في وقت غيره لسه بيفكر. طاقتك عالية، وبتحب تشوف نتيجة سريعة.",
+    strong: [
+      "حسم وقرار سريع من غير تردد",
+      "تنظيم وإدارة وقت وناس",
+      "طاقة عالية، وبيبدأ الشغل من نفسه",
+      "بيطوّر نفسه وبيشد اللي حواليه لفوق"
+    ],
+    weak: [
+      "ممكن يستعجل ويضغط على الناس",
+      "بيقلل من قيمة المشاعر وقت القرار",
+      "صعب عليه يتنازل عن رأيه لو حس إنه صح"
+    ],
+    people: "مباشر وواضح، وبيحترم اللي بيقف قدامه بحجة. مش بيحب اللف والدوران، وده بيخلي ناس تشوفه قاسي وهو بس مستعجل.",
+    work: "بيشتغل أحسن لما يكون مسؤول عن حاجة. في المذاكرة، جدول صارم وأهداف قابلة للقياس أحسن له من خطة مفتوحة."
+  },
+
+  ENTP: {
+    name: "المحاور",
+    tag: "بيقلب الفكرة من كل ناحية",
+    desc: "دماغك سريع، وبتحب النقاش والتحدي الفكري. عندك أفكار كتير، وبتستمتع إنك تحط الاحتمالات وتشوف إيه اللي ماسك فعلاً. الملل أسرع حاجة تطفي حماسك.",
+    strong: [
+      "أفكار جديدة وربط حاجات مش متوقعة",
+      "إقناع وحوار، وبيوصل فكرته بسهولة",
+      "سرعة بديهة في المواقف الجديدة",
+      "بيتعلم أي مجال جديد بسرعة لو حبه"
+    ],
+    weak: [
+      "بيرمي أفكار كتير وما يكمّلش ولا واحدة",
+      "ممكن يجادل لمجرد الجدل",
+      "بيزهق بسرعة من التفاصيل والروتين"
+    ],
+    people: "مرح وخفيف، وبيملى الجلسة. محتاج ينتبه إن النقاش مش معركة، وإن اللي قدامه ممكن ياخد الكلام على قلبه.",
+    work: "بيبدع في البدايات وفي توليد الأفكار، وأقل في التنفيذ الطويل. المذاكرة أقرب له بمناقشة وحل مسائل جديدة مش بإعادة قراءة نفس الصفحة."
+  },
+
+  INFJ: {
+    name: "المستشار",
+    tag: "بيفهم اللي ورا الكلام",
+    desc: "بتقرأ الناس بسرعة وبتشوف اللي مش بيتقال. عندك مبدأ واضح، وبتدور على معنى في اللي بتعمله. لو حسّيت إن الهدف يستاهل، تقدر تشتغل عليه سنين من غير ما تمل.",
+    strong: [
+      "فهم عميق للناس ودوافعهم",
+      "إخلاص ووفاء في العلاقات",
+      "بيلهم الناس بهدوء من غير خطب",
+      "بيحافظ على أهدافه ومبادئه تحت الضغط"
+    ],
+    weak: [
+      "بيسيب نفسه لآخر الناس",
+      "ممكن يبقى مثالي زيادة ويحبط لما الواقع يختلف",
+      "بيكتم غضبه لحد ما ينفجر مرة واحدة"
+    ],
+    people: "علاقات قليلة وعميقة. محتاج حد يسمعه من غير ما يحكم عليه، وبيتعب من العلاقات اللي كلها كلام سطحي.",
+    work: "بيشتغل أحسن لما يحس إن للشغل معنى. المذاكرة محتاجة هدوء، وربط المادة بحاجة بيهمه عشان تثبت."
+  },
+
+  INFP: {
+    name: "الوسيط",
+    tag: "بيمشي ورا اللي بيؤمن بيه",
+    desc: "قيمك أهم عندك من أي مكسب سريع، وبتتعامل مع الناس بلطف ومن غير أحكام. عندك خيال واسع ومشاعر عميقة، وبتعبّر عنها أحسن في الكتابة أو في حاجة بتعملها بإيدك.",
+    strong: [
+      "إحساس عالي بالآخر وبياخد باله من التفاصيل",
+      "أصالة وصدق، وبيمشي زي ما بيقول",
+      "خيال وحس فني",
+      "بيسامح بسرعة ومش بيشيل في نفسه"
+    ],
+    weak: [
+      "صعب عليه يواجه حد",
+      "بيأجل القرارات الصعبة لحد ما تلزمه",
+      "ممكن يغرق في مشاعره ويقفل على نفسه"
+    ],
+    people: "بيدّي الناس أحسن ما عنده، وبيتألم لو حس إنه خيّب حد. محتاج تشجيع ودفء، وبيحتاج حد يفهم إن سكوته مش زعل.",
+    work: "بيشتغل أحسن لما يحب الموضوع. مزاجه بيتأثر بالجو، فمكان هادي وهدف بيهمه بيفرقوا كتير في مذاكرته."
+  },
+
+  ENFJ: {
+    name: "المعلم",
+    tag: "بيشوف أحسن نسخة في الناس",
+    desc: "بتفهم الناس وبتعرف تحركهم، وبتفرح لما حد يتقدم بمساعدتك. عندك كلام بيطمن، وبتحب تكون وسط ناس. بتاخد بالك من اللي واقف على الحيطة قبل ما حد يلاحظ.",
+    strong: [
+      "تواصل قوي وكلام بيطمن",
+      "بيلهم ويشجع من غير ما يطلب حاجة",
+      "بيرتب الناس حوالين هدف",
+      "حساس لاحتياجات الآخرين"
+    ],
+    weak: [
+      "بيهمل نفسه عشان غيره",
+      "صعب عليه يقول رأي سلبي في حد",
+      "ممكن يبقى محتاج رضا الناس زيادة عن اللزوم"
+    ],
+    people: "بيتعامل مع الكل بدفء، وبيدور على إن الكل يبقى مرتاح. ممكن يزعل في صمت لو حس إن مجهوده مش ملحوظ.",
+    work: "بيشتغل أحسن في فريق أو في تدريس. المذاكرة أفضل له بشرح المادة لحد أو بمجموعة، مش قعدة لوحده بالساعات."
+  },
+
+  ENFP: {
+    name: "الملهم",
+    tag: "طاقة وحماس وأفكار",
+    desc: "بتتحمس بسرعة لكل حاجة جديدة، وبتحب تكتشف وتجرّب. علاقاتك دافئة، وبتحب تشوف الناس مبسوطين. عندك قدرة غريبة إنك تشوف احتمالات في حاجة كل الناس شايفينها عادية.",
+    strong: [
+      "حماس وحضور بيفرق في أي مكان",
+      "إبداع وأفكار جديدة",
+      "بيتواصل بسهولة مع أنواع مختلفة من الناس",
+      "بيشوف احتمالات في أي حاجة"
+    ],
+    weak: [
+      "بيمل بسرعة من الحاجة اللي بقت روتين",
+      "بيبدأ كتير وما يكملش",
+      "بيقول كل اللي في دماغه وممكن يضايق حد من غير قصد"
+    ],
+    people: "بيحب الناس وبيتواصل بصدق، وبيعطي من قلبه. محتاج حد يقدر حماسته من غير ما يقلل منها.",
+    work: "بيشتغل أحسن في حاجة فيها حركة وتجديد. المذاكرة محتاجة فترات قصيرة ومكافآت، لأن الجلسة الطويلة بتموّته."
+  },
+
+  ISTJ: {
+    name: "المنظّم",
+    tag: "كلمة وموعد وميعاد",
+    desc: "بتعتمد على الحقائق والتجربة، وبتعمل اللي قلت إنك هتعمله. عندك نظام واضح في يومك، وبتحب الحاجة اللي مضمونة. الناس بتعرف إنها تقدر تعتمد عليك في الوقت الصعب.",
+    strong: [
+      "التزام ودقة في التفاصيل",
+      "ذاكرة قوية للتفاصيل اللي تهم",
+      "بيخلّص اللي بيبدأه",
+      "موثوق، وكلامه مضمون"
+    ],
+    weak: [
+      "بيكره التغيير المفاجئ",
+      "ممكن يبقى حاد في الحكم على اللي مش زي طريقته",
+      "بيرفض الجديد قبل ما يجرّبه"
+    ],
+    people: "هادي ومسؤول، وبيعبر بالعمل مش بالكلام. اللي يعرفه بيلاقيه وقت الحاجة، ومش بيحب المديح الزيادة.",
+    work: "بيشتغل أحسن لما يكون فيه نظام وخطوات واضحة. المذاكرة عنده أقوى لما تكون منتظمة يوم بيوم مش ليلة الامتحان."
+  },
+
+  ISFJ: {
+    name: "الحامي",
+    tag: "بيهتم من غير ما يطلب حاجة",
+    desc: "بتحس بالناس وبتفتكر التفاصيل اللي تهمهم، وبتعمل الحاجات الصغيرة اللي بتريّح الكل. هادي، بس ملاحظ كل حاجة. بتحب الاستقرار والأشخاص اللي تعرفهم.",
+    strong: [
+      "اهتمام صادق وذاكرة للناس ولتفاصيلهم",
+      "صبر طويل",
+      "التزام ووفاء",
+      "بيحافظ على العادات المفيدة"
+    ],
+    weak: [
+      "صعب عليه يقول لأ",
+      "بيخبي احتياجه لحد ما ينساه هو نفسه",
+      "ممكن يتجاهل نفسه عشان يرتاح غيره"
+    ],
+    people: "بيدّي من غير ما يعد، وبيحتاج حد يقدّر. بيتأثر بالكلمة الجارحة أكتر من ما بيبان.",
+    work: "بيشتغل أحسن في بيئة هادية ومستقرة. المذاكرة محتاجة تنظيم ومراجعة منتظمة، لأن التراكم بيرهقه."
+  },
+
+  ESTJ: {
+    name: "المنفّذ",
+    tag: "بيحوّل الخطة لشغل",
+    desc: "بتحب الوضوح والنتيجة، وبتعرف تنظّم الشغل وتوزع المهام. بتتكلم مباشرة وبتقيس الأمور بالنتيجة. القواعد عندك مش شكل، دي اللي بتخلي الشغل يمشي.",
+    strong: [
+      "تنظيم وإدارة وقت",
+      "حسم في القرار",
+      "مسؤولية وبيتحمل نتيجة شغله",
+      "بيحط قواعد الكل بيفهمها"
+    ],
+    weak: [
+      "ممكن يبقى متحكم من غير ما يقصد",
+      "بيستعجل في الحكم على اللي مش زي طريقته",
+      "بيقلل من مشاعر الناس وقت الجد"
+    ],
+    people: "واضح وصريح، وبيحترم اللي بيعمل شغله صح. محتاج يتذكر إن الناس مش كلها بتتحرك بنفس سرعته.",
+    work: "بيشتغل أحسن لما يكون فيه هدف ومواعيد. المذاكرة عنده بأفضل شكل بخطة يومية ومراجعة قصيرة متكررة."
+  },
+
+  ESFJ: {
+    name: "الميسّر",
+    tag: "بيخلي الجو أحسن",
+    desc: "بتحس بالجو العام وبتحب الكل يبقى مرتاح. عندك مهارة في التنظيم والاهتمام بالتفاصيل اللي تفرّح، وبتلاحظ لو حد في المكان مش على طبيعته.",
+    strong: [
+      "تواصل دافئ وبيجمع الناس",
+      "تنظيم للمناسبات والشغل الجماعي",
+      "حساس لاحتياجات الناس",
+      "وفاء وثبات في العلاقات"
+    ],
+    weak: [
+      "محتاج تقدير، وممكن يزعل لو مجهوده مالوش",
+      "بياخد كلام الناس على قلبه",
+      "بيوافق على حساب راحته"
+    ],
+    people: "بيدور على الانسجام، ومش بيحب الخلاف. بيتعب نفسياً من الجو المتوتر أكتر من أي شغل.",
+    work: "بيشتغل أحسن وسط فريق. المذاكرة أفضل له بمجموعة أو على الأقل بمكان فيه حياة مش قعدة معزولة."
+  },
+
+  ISTP: {
+    name: "الحرفي",
+    tag: "بيحل بالطريقة اللي تشتغل",
+    desc: "بتحب تفهم إزاي الحاجة شغالة، وبتتعلم بالعمل مش بالنظري. هادي في المواقف الصعبة، وبتفكر بسرعة وقت اللزوم. الكلام الزيادة بيملّك.",
+    strong: [
+      "حل عملي للمشاكل",
+      "مهارة يدوية وحس ميكانيكي",
+      "هدوء تحت ضغط",
+      "مرونة في المواقف المتغيرة"
+    ],
+    weak: [
+      "صعب يعبّر عن مشاعره",
+      "بيمل من الكلام الطويل والشرح",
+      "ممكن يبقى مستقل زيادة ويرفض المساعدة"
+    ],
+    people: "مش بيتكلم كتير، بس اللي يبقى معاه بيلاقيه وقت الحاجة. بيحب الناس اللي مش بتزنق عليه في كلام.",
+    work: "بيشتغل أحسن لما فيه مشكلة عملية قدامه. المذاكرة أقرب له بالتطبيق وحل المسائل، مش بالحفظ."
+  },
+
+  ISFP: {
+    name: "الفنان",
+    tag: "حس عالي بالتفاصيل",
+    desc: "بتحس بالجمال في الحاجات الصغيرة، وبتحب تعبّر عن نفسك بطريقتك. هادي وودود، ومش بيحب القيود. عندك حس عملي في اللحظة اللي بتحتاجها.",
+    strong: [
+      "حساسية فنية وحس بالتفاصيل",
+      "طيبة وحنية من غير مقابل",
+      "مرونة وتقبّل للآخر",
+      "بيعيش اللحظة ويستمتع باللي قدامه"
+    ],
+    weak: [
+      "صعب عليه الخلاف والمواجهة",
+      "بيسيب الأمور لآخر وقت",
+      "ممكن يضيع في مشاعره ويقفل على نفسه"
+    ],
+    people: "بيتعامل بلطف، وبيرفض بالصمت مش بالكلام. محتاج حد يفهم إن هدوئه مش موافقة على كل حاجة.",
+    work: "بيشتغل أحسن لما يحب اللي بيعمله. المذاكرة محتاجة مكان هادي ومهام قصيرة عشان ما يمّلش."
+  },
+
+  ESTP: {
+    name: "المبادر",
+    tag: "بيتحرك بسرعة",
+    desc: "بتحب الحركة والتجربة، وبتتعلم بالتجربة المباشرة. بتقرأ الموقف بسرعة وبتاخد قرار في اللحظة. الانتظار أصعب حاجة عليك.",
+    strong: [
+      "سرعة بديهة في المواقف الجديدة",
+      "جرأة في البدء",
+      "عملية، وبتحل بأقل خطوات",
+      "طاقة عالية وسط الناس"
+    ],
+    weak: [
+      "بيستعجل في القرار",
+      "بيمل من الروتين بسرعة",
+      "ممكن يخاطر من غير ما يحسب العواقب"
+    ],
+    people: "اجتماعي ومرح، بيدخل الجو بسرعة، وبيعرف يفك أي كسرة في الجلسة.",
+    work: "بيشتغل أحسن تحت ضغط أو في موقف متغير. المذاكرة محتاجة تحديات قصيرة ومسائل بتتغير، مش جلسة طويلة هادية."
+  },
+
+  ESFP: {
+    name: "المحتفل",
+    tag: "بيعيش اللحظة",
+    desc: "بتحب الناس والحركة والجو الحلو، وبتعرف تفرّح اللي حواليك. عندك حس عملي وحضور قوي، والناس بتنجذب لطاقتك.",
+    strong: [
+      "دفء وحضور",
+      "عملية في اللحظة",
+      "بيتعامل مع أنواع الناس بسهولة",
+      "مرن وبيمشي مع الموقف"
+    ],
+    weak: [
+      "بيأجل الحاجات المملة",
+      "بياخد قرارات بسرعة العاطفة",
+      "ممكن يتهرب من المواجهة"
+    ],
+    people: "علاقات واسعة ودافئة، وبيحب يبقى وسط الناس. الجو الثقيل بيقفل عليه نفسياً.",
+    work: "بيشتغل أحسن لما فيه تفاعل وحركة. المذاكرة أفضل له بمجموعة أو بمهام قصيرة وبينها فواصل."
+  }
+};
+/* ================= المنطق ================= */
+(function () {
+  "use strict";
+
+  var ICONS = {
+    list: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M9 6h12M9 12h12M9 18h12"/><circle cx="4" cy="6" r="1.4" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.4" fill="currentColor" stroke="none"/></svg>',
+    clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8.8"/><path d="M12 7.2V12l3.4 2"/></svg>',
+    globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8.8"/><path d="M3.4 12h17.2M12 3.2c2.6 2.6 2.6 15 0 17.6M12 3.2c-2.6 2.6-2.6 15 0 17.6"/></svg>',
+    lock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4.2" y="10" width="15.6" height="10.2" rx="2.8"/><path d="M8 10V7.6a4 4 0 0 1 8 0V10"/></svg>',
+    spark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.2l1.9 5.2 5.2 1.9-5.2 1.9L12 17.4l-1.9-5.2L4.9 10.3l5.2-1.9L12 3.2z"/></svg>',
+    users: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="9" cy="8" r="3.3"/><path d="M3.2 19.6c0-3.2 2.6-5.2 5.8-5.2s5.8 2 5.8 5.2"/><path d="M16 5.3a3.1 3.1 0 0 1 0 5.6"/><path d="M17.6 19.6c0-2.3-.8-3.9-2.2-4.9"/></svg>',
+    star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6z"/></svg>',
+    book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 5.4A2.4 2.4 0 0 1 6.6 3h13.2v14.4H6.6a2.4 2.4 0 0 0-2.4 2.4V5.4z"/><path d="M4.2 19.8a2.4 2.4 0 0 1 2.4-2.4h13.2V21H6.6a2.4 2.4 0 0 1-2.4-1.2z"/></svg>',
+    heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 20.2s-7.2-4.5-7.2-9.2a4.1 4.1 0 0 1 7.2-2.6 4.1 4.1 0 0 1 7.2 2.6c0 4.7-7.2 9.2-7.2 9.2z"/></svg>',
+    chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4.5 19.5V11M10 19.5V4.8M15.5 19.5v-5.4M21 19.5H3"/></svg>',
+    id: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4.8" width="18" height="14.4" rx="3"/><circle cx="8.8" cy="10.6" r="2.1"/><path d="M5.6 16.4c.6-1.6 1.7-2.4 3.2-2.4s2.6.8 3.2 2.4"/><path d="M14.4 10h4M14.4 13.6h4"/></svg>',
+    copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11.4" height="11.4" rx="2.6"/><path d="M15 5.6A2.6 2.6 0 0 0 12.4 3H6.6A2.6 2.6 0 0 0 4 5.6v5.8A2.6 2.6 0 0 0 6.6 14"/></svg>',
+    check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 12.6l4.6 4.6L19.2 7.4"/></svg>',
+    alert: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.2l8.6 15.4H3.4L12 4.2z"/><path d="M12 9.8v4.4"/><circle cx="12" cy="17" r="1" fill="currentColor" stroke="none"/></svg>',
+    info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.6"/><circle cx="12" cy="7.7" r="1" fill="currentColor" stroke="none"/></svg>',
+    refresh: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.7-6"/><path d="M20.2 4.4v4.4h-4.4"/></svg>',
+    moon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 14.8A8.6 8.6 0 0 1 9.2 3.6a8.6 8.6 0 1 0 11.2 11.2z"/></svg>',
+    sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>',
+    menu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
+    close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+    prev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>',
+    next: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
+    mark: '<svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true" focusable="false"><polygon points="49.83,38.50 48.15,5.04 51.85,5.04 50.17,38.50"/><polygon points="52.81,38.85 59.85,6.09 63.42,7.05 53.14,38.94"/><polygon points="55.60,39.96 70.88,10.14 74.08,11.98 55.90,40.13"/><polygon points="58.01,41.75 80.49,16.90 83.10,19.51 58.25,41.99"/><polygon points="59.87,44.10 88.02,25.92 89.86,29.12 60.04,44.40"/><polygon points="61.06,46.86 92.95,36.58 93.91,40.15 61.15,47.19"/><polygon points="61.50,49.83 94.96,48.15 94.96,51.85 61.50,50.17"/><polygon points="61.15,52.81 93.91,59.85 92.95,63.42 61.06,53.14"/><polygon points="60.04,55.60 89.86,70.88 88.02,74.08 59.87,55.90"/><polygon points="58.25,58.01 83.10,80.49 80.49,83.10 58.01,58.25"/><polygon points="55.90,59.87 74.08,88.02 70.88,89.86 55.60,60.04"/><polygon points="53.14,61.06 63.42,92.95 59.85,93.91 52.81,61.15"/><polygon points="50.17,61.50 51.85,94.96 48.15,94.96 49.83,61.50"/><polygon points="47.19,61.15 40.15,93.91 36.58,92.95 46.86,61.06"/><polygon points="44.40,60.04 29.12,89.86 25.92,88.02 44.10,59.87"/><polygon points="41.99,58.25 19.51,83.10 16.90,80.49 41.75,58.01"/><polygon points="40.13,55.90 11.98,74.08 10.14,70.88 39.96,55.60"/><polygon points="38.94,53.14 7.05,63.42 6.09,59.85 38.85,52.81"/><polygon points="38.50,50.17 5.04,51.85 5.04,48.15 38.50,49.83"/><polygon points="38.85,47.19 6.09,40.15 7.05,36.58 38.94,46.86"/><polygon points="39.96,44.40 10.14,29.12 11.98,25.92 40.13,44.10"/><polygon points="41.75,41.99 16.90,19.51 19.51,16.90 41.99,41.75"/><polygon points="44.10,40.13 25.92,11.98 29.12,10.14 44.40,39.96"/><polygon points="46.86,38.94 36.58,7.05 40.15,6.09 47.19,38.85"/></svg>'
+  };
+
+  function $(id) { return document.getElementById(id); }
+
+  /* ---------- أيقونات ---------- */
+  function paintIcons(root) {
+    var nodes = (root || document).querySelectorAll("[data-ic]");
+    for (var i = 0; i < nodes.length; i++) {
+      var key = nodes[i].getAttribute("data-ic");
+      if (ICONS[key]) nodes[i].innerHTML = ICONS[key];
+    }
+  }
+  function paintLogos() {
+    var logos = document.querySelectorAll(".logo");
+    for (var i = 0; i < logos.length; i++) logos[i].innerHTML = ICONS.mark;
+  }
+
+  /* ---------- الوضع الليلي ---------- */
+  var THEME_KEY = "mbti-theme";
+  var THEME_META = { light: "#f6f4fd", dark: "#120f1e" };
+
+  function readTheme() {
+    try { return localStorage.getItem(THEME_KEY); } catch (e) { return null; }
+  }
+  function writeTheme(t) {
+    try { localStorage.setItem(THEME_KEY, t); } catch (e) { /* التخزين مش متاح، بنكمل عادي */ }
+  }
+  function applyTheme(t, save) {
+    document.documentElement.setAttribute("data-theme", t);
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", THEME_META[t] || THEME_META.light);
+    var btn = $("theme-btn");
+    if (btn) {
+      btn.innerHTML = t === "dark" ? ICONS.sun : ICONS.moon;
+      btn.setAttribute("aria-label", t === "dark" ? "الوضع النهاري" : "الوضع الليلي");
+      btn.setAttribute("title", t === "dark" ? "الوضع النهاري" : "الوضع الليلي");
+      btn.setAttribute("aria-pressed", t === "dark" ? "true" : "false");
+    }
+    if (save) writeTheme(t);
+  }
+  var startTheme = readTheme();
+  if (startTheme !== "dark" && startTheme !== "light") {
+    startTheme = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+  }
+  applyTheme(startTheme, false);
+
+  $("theme-btn").addEventListener("click", function () {
+    var now = document.documentElement.getAttribute("data-theme");
+    applyTheme(now === "dark" ? "light" : "dark", true);
+  });
+
+  /* ---------- الشريط العلوي ---------- */
+  var nav = $("site-nav");
+  var menuBtn = $("menu-btn");
+  menuBtn.innerHTML = ICONS.menu;
+  function closeNav() {
+    nav.classList.remove("open");
+    menuBtn.innerHTML = ICONS.menu;
+    menuBtn.setAttribute("aria-expanded", "false");
+  }
+  menuBtn.addEventListener("click", function () {
+    var open = nav.classList.toggle("open");
+    menuBtn.innerHTML = open ? ICONS.close : ICONS.menu;
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  function setNav(id) {
+    var links = nav.querySelectorAll("a");
+    for (var i = 0; i < links.length; i++) {
+      links[i].classList.toggle("on", links[i].getAttribute("data-go") === id);
+    }
+  }
+
+  /* ---------- التنقل بين الشاشات ---------- */
+  function show(id) {
+    var screens = document.querySelectorAll(".screen");
+    for (var i = 0; i < screens.length; i++) screens[i].classList.remove("on");
+    $(id).classList.add("on");
+    if (id !== "scr-quiz") clearAdvance();
+    document.body.classList.toggle("on-quiz", id === "scr-quiz");
+    if (id === "scr-landing") setNav("landing"); else setNav("");
+    window.scrollTo(0, 0);
+  }
+  function goLanding(id) {
+    show("scr-landing");
+    closeNav();
+    if (!id) return;
+    setTimeout(function () {
+      var el = $(id);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 70);
+  }
+  var scrollLinks = nav.querySelectorAll("a[data-scroll]");
+  for (var si = 0; si < scrollLinks.length; si++) {
+    scrollLinks[si].addEventListener("click", function (e) {
+      e.preventDefault();
+      goLanding(this.getAttribute("data-scroll"));
+    });
+  }
+  var homeLinks = nav.querySelectorAll('a[data-go]');
+  for (var hi = 0; hi < homeLinks.length; hi++) {
+    homeLinks[hi].addEventListener("click", function (e) {
+      e.preventDefault();
+      goLanding(null);
+    });
+  }
+  $("brand-link").addEventListener("click", function (e) { e.preventDefault(); goLanding(null); });
+  $("foot-brand").addEventListener("click", function (e) { e.preventDefault(); goLanding(null); });
+
+  /* ---------- الحالة ---------- */
+  var advanceTimer = null;
+  var TOTAL = QUESTIONS.length;
+  var OPTIONS = [
+    { v: 2, label: "أوافق بشدة" },
+    { v: 1, label: "أوافق" },
+    { v: 0, label: "محايد" },
+    { v: -1, label: "مش موافق" },
+    { v: -2, label: "مش موافق خالص" }
+  ];
+  var AR_DIGITS = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"];
+
+  var answers = new Array(TOTAL);
+  for (var i = 0; i < TOTAL; i++) answers[i] = null;
+  var idx = 0;
+  var country = null;
+  var lastResult = null;
+
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR_DIGITS[+d]; }); }
+  function pctStr(n) { return "\u2066" + ar(n) + "%\u2069"; }
+  function axisOfPole(p) {
+    for (var i = 0; i < AXES.length; i++) if (AXES[i].a === p || AXES[i].b === p) return AXES[i];
+    return null;
+  }
+
+  var toastTimer = null;
+  function toast(msg) {
+    var t = $("toast");
+    t.textContent = msg;
+    t.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove("on"); }, 2400);
+  }
+
+  /* ---------- شبكة الأنماط ---------- */
+  function buildTypes() {
+    var box = $("types-grid");
+    box.innerHTML = "";
+    GROUP_ORDER.forEach(function (g) {
+      var meta = GROUPS[g];
+      var fam = document.createElement("div");
+      fam.className = "fam";
+
+      var head = document.createElement("div");
+      head.className = "fam-head";
+      head.innerHTML = '<span class="dot" style="background:' + meta.tone + '"></span>' +
+        "<b>" + meta.label + "</b><span>" + meta.who + "</span>";
+      fam.appendChild(head);
+
+      var list = document.createElement("div");
+      list.className = "types";
+      Object.keys(PROFILES).forEach(function (code) {
+        if (groupOf(code) !== g) return;
+        var p = PROFILES[code];
+        var row = document.createElement("div");
+        row.className = "trow";
+        row.innerHTML = '<span class="code" style="background:' + meta.tint + ";color:" + meta.tone + '">' + code + "</span>" +
+          "<b>" + p.name + "</b><span>" + p.tag + "</span>";
+        list.appendChild(row);
+      });
+      fam.appendChild(list);
+      box.appendChild(fam);
+    });
+  }
+
+  /* ---------- شبكة البلدان ---------- */
+  function buildCountries() {
+    var box = $("country-grid");
+    box.innerHTML = "";
+    COUNTRIES.forEach(function (c) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "cbtn";
+      b.innerHTML = '<span class="radio" aria-hidden="true"></span><span><b>' + c.name + "</b><span>لهجة " + c.dialect + "</span></span>";
+      b.addEventListener("click", function () {
+        country = c;
+        var all = box.querySelectorAll(".cbtn");
+        for (var k = 0; k < all.length; k++) all[k].classList.remove("sel");
+        b.classList.add("sel");
+        startQuiz();
+      });
+      box.appendChild(b);
+    });
+  }
+
+  /* ---------- الأسئلة ---------- */
+  function exampleFor(i) {
+    if (!country) return "";
+    var ax = axisOfPole(QUESTIONS[i][0]);
+    var pool = country.lines[ax.theme];
+    if (!pool || !pool.length) return "";
+    var seen = 0;
+    for (var k = 0; k < i; k++) {
+      if (axisOfPole(QUESTIONS[k][0]) === ax) seen++;
+    }
+    return pool[seen % pool.length];
+  }
+
+  function answeredCount() {
+    var n = 0;
+    for (var i = 0; i < TOTAL; i++) if (answers[i] !== null) n++;
+    return n;
+  }
+
+  function renderQuestion() {
+    var ax = axisOfPole(QUESTIONS[idx][0]);
+    $("q-pill").textContent = ax ? ax.pill : "";
+    $("q-text").textContent = QUESTIONS[idx][1];
+    $("q-count").textContent = "السؤال " + ar(idx + 1) + " من " + ar(TOTAL);
+
+    var done = answeredCount();
+    var pct = Math.round(done / TOTAL * 100);
+    $("q-fill").style.width = pct + "%";
+    $("q-pct").textContent = pctStr(pct);
+    $("q-bar").setAttribute("aria-valuenow", String(done));
+    $("q-bar").setAttribute("aria-valuetext", "جاوبت على " + ar(done) + " من " + ar(TOTAL));
+
+    var ex = $("q-ex");
+    var line = exampleFor(idx);
+    if (line) {
+      ex.innerHTML = "<b>مثال " + country.dialect + ":</b> " + line;
+      ex.style.display = "";
+    } else {
+      ex.style.display = "none";
+    }
+
+    var box = $("q-opts");
+    box.innerHTML = "";
+    OPTIONS.forEach(function (opt) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "opt";
+      b.setAttribute("data-v", String(opt.v));
+      b.setAttribute("aria-pressed", answers[idx] === opt.v ? "true" : "false");
+      b.innerHTML = '<span class="radio" aria-hidden="true"></span><span>' + opt.label + "</span>";
+      if (answers[idx] === opt.v) b.classList.add("sel");
+      b.addEventListener("click", function () { pick(opt.v, b); });
+      box.appendChild(b);
+    });
+
+    var prev = $("btn-prev");
+    var next = $("btn-next");
+    prev.disabled = idx === 0;
+    next.disabled = answers[idx] === null;
+    next.innerHTML = (idx === TOTAL - 1 ? "اعرض النتيجة" : "التالي") + '<span class="i">' + ICONS.next + "</span>";
+  }
+
+  function pick(v, btn) {
+    answers[idx] = v;
+    var siblings = document.querySelectorAll("#q-opts .opt");
+    for (var i = 0; i < siblings.length; i++) {
+      siblings[i].classList.remove("sel");
+      siblings[i].setAttribute("aria-pressed", "false");
+    }
+    btn.classList.add("sel");
+    btn.setAttribute("aria-pressed", "true");
+    $("btn-next").disabled = false;
+
+    var done = answeredCount();
+    var pct = Math.round(done / TOTAL * 100);
+    $("q-fill").style.width = pct + "%";
+    $("q-pct").textContent = pctStr(pct);
+    $("q-bar").setAttribute("aria-valuenow", String(done));
+
+    clearAdvance();
+    advanceTimer = setTimeout(function () {
+      advanceTimer = null;
+      goNext();
+    }, 300);
+  }
+
+  function clearAdvance() {
+    if (advanceTimer) { clearTimeout(advanceTimer); advanceTimer = null; }
+  }
+
+  function goNext() {
+    clearAdvance();
+    if (answers[idx] === null) return;
+    if (idx < TOTAL - 1) {
+      idx++;
+      renderQuestion();
+      window.scrollTo(0, 0);
+    } else {
+      finish();
+    }
+  }
+  function goPrev() {
+    clearAdvance();
+    if (idx > 0) {
+      idx--;
+      renderQuestion();
+      window.scrollTo(0, 0);
+    }
+  }
+
+  function startQuiz() {
+    clearAdvance();
+    for (var i = 0; i < TOTAL; i++) answers[i] = null;
+    idx = 0;
+    lastResult = null;
+    renderQuestion();
+    show("scr-quiz");
+  }
+
+  /* ---------- الحساب ---------- */
+  function scoreAll() {
+    var out = {};
+    AXES.forEach(function (ax) {
+      var a = 0, b = 0;
+      for (var i = 0; i < TOTAL; i++) {
+        var v = answers[i] === null ? 0 : answers[i];
+        if (QUESTIONS[i][0] === ax.a) a += v;
+        else if (QUESTIONS[i][0] === ax.b) b += v;
+      }
+      var diff = a - b; /* من -24 لـ 24، الموجب ناحية القطب الأول */
+      var tie = diff === 0;
+      out[ax.id] = {
+        ax: ax,
+        diff: diff,
+        letter: diff > 0 ? ax.a : (diff < 0 ? ax.b : ax.tie),
+        tie: tie,
+        pctA: Math.round((diff + 24) / 48 * 100)
+      };
+    });
+    return out;
+  }
+
+  /* ---------- النتيجة ---------- */
+  function finish() {
+    var res = scoreAll();
+    var code = res.EI.letter + res.SN.letter + res.TF.letter + res.JP.letter;
+    var p = PROFILES[code];
+    var g = GROUPS[groupOf(code)];
+    lastResult = { code: code, res: res };
+
+    var card = $("rcard");
+    card.style.setProperty("--tint", g.tint);
+    card.style.setProperty("--tone", g.tone);
+
+    var codeBox = $("r-code");
+    codeBox.innerHTML = "";
+    code.split("").forEach(function (ch) {
+      var el = document.createElement("b");
+      el.textContent = ch;
+      codeBox.appendChild(el);
+    });
+
+    $("r-name").textContent = p.name;
+    $("r-tag").textContent = g.label + " · " + p.tag;
+    $("r-desc").textContent = p.desc;
+    fillList("r-strong", p.strong);
+    fillList("r-weak", p.weak);
+    $("r-people").textContent = p.people;
+    $("r-work").textContent = p.work;
+
+    var ties = [];
+    AXES.forEach(function (ax, ai) {
+      var r = res[ax.id];
+      if (r.tie) {
+        var other = r.letter === ax.a ? ax.b : ax.a;
+        var alt = code.split("");
+        alt[ai] = other;
+        ties.push("محور " + ax.aName + " / " + ax.bName + " طلع متعادل عندك بالظبط، فاخترنا «" + r.letter +
+          "» كاختيار افتراضي. النوع " + alt.join("") + " قريب منك بنفس الدرجة.");
+      }
+    });
+    var noteBox = $("r-note");
+    noteBox.innerHTML = "";
+    if (ties.length) {
+      var d = document.createElement("p");
+      d.className = "tnote";
+      d.textContent = ties.join("\n");
+      noteBox.appendChild(d);
+    }
+
+    var axesBox = $("r-axes");
+    axesBox.innerHTML = "";
+    AXES.forEach(function (ax) {
+      var r = res[ax.id];
+      var domA = r.letter === ax.a;
+      var pA = r.pctA, pB = 100 - pA;
+
+      var row = document.createElement("div");
+      row.className = "ax";
+      var top = document.createElement("div");
+      top.className = "ax-top";
+      var first = document.createElement("span");
+      first.innerHTML = "<b>" + ax.a + "</b> " + ax.aName + (r.tie ? "" : (domA ? ' <em>' + ar(pA) + "%</em>" : ""));
+      var second = document.createElement("span");
+      second.innerHTML = "<b>" + ax.b + "</b> " + ax.bName + (r.tie ? "" : (domA ? "" : ' <em>' + ar(pB) + "%</em>"));
+      top.appendChild(first);
+      top.appendChild(second);
+
+      var track = document.createElement("div");
+      track.className = "ax-track";
+      var fill = document.createElement("div");
+      fill.className = "fill";
+      fill.style.width = pA + "%";
+      var knob = document.createElement("div");
+      knob.className = "knob";
+      knob.style.insetInlineStart = "calc(" + pA + "% - 8px)";
+      track.appendChild(fill);
+      track.appendChild(knob);
+      row.appendChild(top);
+      row.appendChild(track);
+      axesBox.appendChild(row);
+    });
+
+    show("scr-result");
+  }
+
+  function fillList(id, items) {
+    var ul = $(id);
+    ul.innerHTML = "";
+    items.forEach(function (t) {
+      var li = document.createElement("li");
+      li.textContent = t;
+      ul.appendChild(li);
+    });
+  }
+
+  /* ---------- نسخ النتيجة ---------- */
+  function resultText() {
+    if (!lastResult) return "";
+    var p = PROFILES[lastResult.code];
+    var res = lastResult.res;
+    var lines = [];
+    lines.push("نتيجتي في اختبار الأنماط الستة عشر: " + lastResult.code + " — " + p.name);
+    lines.push(p.tag);
+    lines.push("");
+    lines.push(p.desc);
+    lines.push("");
+    lines.push("نقاط قوتي: " + p.strong.join(" / "));
+    lines.push("حاجات تحتاج انتباهي: " + p.weak.join(" / "));
+    lines.push("");
+    AXES.forEach(function (ax) {
+      var r = res[ax.id];
+      if (r.tie) lines.push(ax.aName + " / " + ax.bName + ": متعادل");
+      else {
+        var dom = r.letter === ax.a ? ax.aName : ax.bName;
+        lines.push(ax.aName + " / " + ax.bName + ": " + dom + " " + pctStr(Math.max(r.pctA, 100 - r.pctA)));
+      }
+    });
+    lines.push("");
+    lines.push("الاختبار للتسلية والتعرف على النفس، مش تشخيص ولا مقياس علمي.");
+    return lines.join("\n");
+  }
+
+  function fallbackCopy(text) {
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, ta.value.length);
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      ok ? resolve() : reject(new Error("copy"));
+    });
+  }
+
+  function copyResult() {
+    var text = resultText();
+    var p;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      p = navigator.clipboard.writeText(text).catch(function () { return fallbackCopy(text); });
+    } else {
+      p = fallbackCopy(text);
+    }
+    p.then(function () { toast("تم النسخ ✓"); })
+     .catch(function () { toast("النسخ التلقائي مش متاح هنا، حدد النص بإيدك"); });
+  }
+
+  /* ---------- الأزرار ---------- */
+  $("cta-top").addEventListener("click", function () { show("scr-country"); });
+  $("cta-bottom").addEventListener("click", function () { show("scr-country"); });
+  $("country-back").addEventListener("click", function () { goLanding(null); });
+  $("btn-copy").addEventListener("click", copyResult);
+  $("btn-retake").addEventListener("click", startQuiz);
+  $("btn-change-country").addEventListener("click", function () { show("scr-country"); });
+  $("btn-prev").addEventListener("click", goPrev);
+  $("btn-next").addEventListener("click", goNext);
+
+  document.addEventListener("keydown", function (e) {
+    if (!$("scr-quiz").classList.contains("on")) return;
+    if (e.key === "ArrowLeft") { e.preventDefault(); goNext(); }
+    else if (e.key === "ArrowRight") { e.preventDefault(); goPrev(); }
+    else if (e.key === "Enter" && document.activeElement === document.body) { e.preventDefault(); goNext(); }
+    else if (/^[1-5]$/.test(e.key)) {
+      var list = document.querySelectorAll("#q-opts .opt");
+      var n = parseInt(e.key, 10) - 1;
+      if (list[n]) { e.preventDefault(); list[n].click(); }
+    }
+  });
+
+  paintLogos();
+  paintIcons(document);
+  buildTypes();
+  buildCountries();
+})();
+</script>
+</body>
+</html>
